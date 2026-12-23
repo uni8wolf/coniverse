@@ -16,7 +16,7 @@ export const T = {
     genericStar: '是一颗恒星。它的光走了很久才到达这里。',
     genericGalaxy: ['这是一个星系：由几千亿颗恒星组成的大家庭，像一座漂浮在宇宙中的星星之城。', '星系与星系之间，隔着几百万光年的太空。'],
     genericMoon: '是一颗卫星，它绕着行星转。',
-    creditBody: '代码：MIT 许可；原创故事与文字：CC BY 4.0；恒星数据：HYG 星表（CC BY-SA 4.0）；星系数据：OpenNGC（CC BY-SA 4.0）；星座连线与名称：d3-celestial（BSD-3）；行星贴图：Solar System Scope（CC BY 4.0）；音乐：《Frozen Star》，Kevin MacLeod（incompetech.com），CC BY 4.0；三维引擎：three.js（MIT）；朗读录音：使用 NVIDIA Magpie TTS Multilingual（NVIDIA 开放模型许可）在本地生成并保存。行星位置按开普勒轨道公式计算，精度适合观看，不用于观测。卫星轨道为简化模型。大尺度宇宙网为程序生成的示意图。恒星近看时的样子为示意，比真实大小画得大得多。',
+    creditBody: '代码：在人指导下由 AI 协助编写（MIT 许可）；原创故事与文字：CC BY 4.0；恒星数据：HYG 星表（CC BY-SA 4.0）；星系数据：OpenNGC（CC BY-SA 4.0）；星座连线与名称：d3-celestial（BSD-3）；行星贴图：Solar System Scope（CC BY 4.0）；音乐：《Frozen Star》，Kevin MacLeod（incompetech.com），CC BY 4.0；三维引擎：three.js（MIT）；朗读录音：使用 NVIDIA Magpie TTS Multilingual（NVIDIA 开放模型许可）在本地生成并保存。行星位置按开普勒轨道公式计算，精度适合观看，不用于观测。卫星轨道为简化模型。大尺度宇宙网为程序生成的示意图。恒星近看时的样子为示意，比真实大小画得大得多。',
     bodies: {
       sun: { n: '太阳', tag: '离我们最近的恒星', f: [
         '太阳是一颗恒星：一个巨大的、燃烧着的气体球，主要成分是氢和氦。',
@@ -364,7 +364,7 @@ export const T = {
     genericStar: 'is a star. Its light travelled a long time to reach us.',
     genericGalaxy: ['This is a galaxy: a family of hundreds of billions of stars, like a city of stars floating in space.', 'Galaxies are separated by millions of light-years of nearly empty space.'],
     genericMoon: 'is a moon. It orbits a planet.',
-    creditBody: 'Code: MIT licence. Original stories and text: CC BY 4.0. Stars: HYG database (CC BY-SA 4.0). Galaxies: OpenNGC (CC BY-SA 4.0). Constellation lines and names: d3-celestial (BSD-3). Planet textures: Solar System Scope (CC BY 4.0). Music: "Frozen Star" by Kevin MacLeod (incompetech.com), CC BY 4.0. 3D engine: three.js (MIT). Narration: generated locally with NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) and stored as local MP3s. Planet positions are computed from Keplerian orbits and are accurate enough for viewing, not for observation. Moon orbits are simplified. The cosmic web on the largest scale is a procedural illustration. Stars seen close up are drawn far larger than they really look.',
+    creditBody: 'Code: written with AI assistance under human direction (MIT licence). Original stories and text: CC BY 4.0. Stars: HYG database (CC BY-SA 4.0). Galaxies: OpenNGC (CC BY-SA 4.0). Constellation lines and names: d3-celestial (BSD-3). Planet textures: Solar System Scope (CC BY 4.0). Music: "Frozen Star" by Kevin MacLeod (incompetech.com), CC BY 4.0. 3D engine: three.js (MIT). Narration: generated locally with NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) and stored as local MP3s. Planet positions are computed from Keplerian orbits and are accurate enough for viewing, not for observation. Moon orbits are simplified. The cosmic web on the largest scale is a procedural illustration. Stars seen close up are drawn far larger than they really look.',
     bodies: {
       sun: { n: 'Sun', tag: 'Our closest star', f: [
         'The Sun is a star: a giant ball of hot gas, made mostly of hydrogen and helium.',
@@ -715,7 +715,7 @@ export const T = {
     genericStar: 'は恒星です。その光は長い旅をしてここへ届きました。', genericMoon: 'は衛星です。惑星のまわりをまわっています。',
     genericGalaxy: ['これは銀河：数千億の星の大家族で、宇宙にうかぶ星の町みたいです。', '銀河と銀河のあいだには、数百万光年のほぼ空っぽの宇宙が広がっています。'],
     distLead: '距離は約 ', distLY: ' 光年です。',
-    creditBody: 'コード：MIT ライセンス。オリジナルの物語と文章：CC BY 4.0。恒星データ：HYG（CC BY-SA 4.0）。銀河データ：OpenNGC（CC BY-SA 4.0）。星座：d3-celestial（BSD-3）。惑星の画像：Solar System Scope（CC BY 4.0）。音楽：「Frozen Star」Kevin MacLeod（incompetech.com）、CC BY 4.0。3Dエンジン：three.js（MIT）。朗読音声：NVIDIA Magpie TTS Multilingual（NVIDIA Open Model License）でローカルに生成し、ローカルに保存。',
+    creditBody: 'コード：人の指示のもと AI の支援で作成（MIT ライセンス）。オリジナルの物語と文章：CC BY 4.0。恒星データ：HYG（CC BY-SA 4.0）。銀河データ：OpenNGC（CC BY-SA 4.0）。星座：d3-celestial（BSD-3）。惑星の画像：Solar System Scope（CC BY 4.0）。音楽：「Frozen Star」Kevin MacLeod（incompetech.com）、CC BY 4.0。3Dエンジン：three.js（MIT）。朗読音声：NVIDIA Magpie TTS Multilingual（NVIDIA Open Model License）でローカルに生成し、ローカルに保存。',
     bodies: {
       sun: { n: '太陽', tag: 'いちばん近い恒星', f: [
         '太陽は恒星：水素とヘリウムからなる、もえるガスの大きな球です。',
@@ -1086,7 +1086,7 @@ export const T = {
     genericStar: 'ist ein Stern. Sein Licht hat eine lange Reise hinter sich.', genericMoon: 'ist ein Mond. Er kreist um einen Planeten.',
     genericGalaxy: ['Das ist eine Galaxie: eine Familie von Hunderten von Milliarden Sternen, wie eine Stadt aus Sternen im Weltall.', 'Galaxien sind durch Millionen Lichtjahre fast leeren Raums getrennt.'],
     distLead: 'Sie ist etwa ', distLY: ' Lichtjahre entfernt.',
-    creditBody: 'Code: MIT-Lizenz. Eigene Geschichten und Texte: CC BY 4.0. Sterne: HYG (CC BY-SA 4.0). Galaxien: OpenNGC (CC BY-SA 4.0). Sternbilder: d3-celestial (BSD-3). Planetbilder: Solar System Scope (CC BY 4.0). Musik: „Frozen Star" von Kevin MacLeod (incompetech.com), CC BY 4.0. 3D-Engine: three.js (MIT). Vorlesestimme: lokal erzeugt mit NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) und als lokale MP3s gespeichert.',
+    creditBody: 'Code: unter menschlicher Anleitung mit KI-Unterstützung geschrieben (MIT-Lizenz). Eigene Geschichten und Texte: CC BY 4.0. Sterne: HYG (CC BY-SA 4.0). Galaxien: OpenNGC (CC BY-SA 4.0). Sternbilder: d3-celestial (BSD-3). Planetbilder: Solar System Scope (CC BY 4.0). Musik: „Frozen Star" von Kevin MacLeod (incompetech.com), CC BY 4.0. 3D-Engine: three.js (MIT). Vorlesestimme: lokal erzeugt mit NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) und als lokale MP3s gespeichert.',
     bodies: {
       sun: { n: 'Sonne', tag: 'Unser nächster Stern', f: [
         'Die Sonne ist ein Stern: eine riesige Kugel aus heißem Gas, meist Wasserstoff und Helium.',
@@ -1457,7 +1457,7 @@ export const T = {
     genericStar: 'es una estrella. Su luz viajó mucho tiempo hasta llegar aquí.', genericMoon: 'es una luna. Gira alrededor de un planeta.',
     genericGalaxy: ['Esto es una galaxia: una familia de cientos de miles de millones de estrellas, como una ciudad de estrellas flotando en el espacio.', 'Entre galaxia y galaxia hay millones de años luz de espacio casi vacío.'],
     distLead: 'Está a unos ', distLY: ' años luz.',
-    creditBody: 'Código: licencia MIT. Historias y textos originales: CC BY 4.0. Estrellas: HYG (CC BY-SA 4.0). Galaxias: OpenNGC (CC BY-SA 4.0). Constelaciones: d3-celestial (BSD-3). Texturas de planetas: Solar System Scope (CC BY 4.0). Música: «Frozen Star» de Kevin MacLeod (incompetech.com), CC BY 4.0. Motor 3D: three.js (MIT). Narración: generada localmente con NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) y guardada como MP3 locales.',
+    creditBody: 'Código: escrito con ayuda de IA bajo dirección humana (licencia MIT). Historias y textos originales: CC BY 4.0. Estrellas: HYG (CC BY-SA 4.0). Galaxias: OpenNGC (CC BY-SA 4.0). Constelaciones: d3-celestial (BSD-3). Texturas de planetas: Solar System Scope (CC BY 4.0). Música: «Frozen Star» de Kevin MacLeod (incompetech.com), CC BY 4.0. Motor 3D: three.js (MIT). Narración: generada localmente con NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) y guardada como MP3 locales.',
     bodies: {
       sun: { n: 'Sol', tag: 'Nuestra estrella más cercana', f: [
         'El Sol es una estrella: una bola enorme de gas caliente, sobre todo hidrógeno y helio.',
@@ -1828,7 +1828,7 @@ export const T = {
     genericStar: 'est une étoile. Sa lumière a voyagé longtemps pour arriver ici.', genericMoon: 'est une lune. Elle tourne autour d\'une planète.',
     genericGalaxy: ['Ceci est une galaxie : une famille de centaines de milliards d\'étoiles, comme une ville d\'étoiles flottant dans l\'espace.', 'Entre les galaxies, des millions d\'années lumière d\'espace presque vide.'],
     distLead: 'Elle est à environ ', distLY: ' années lumière.',
-    creditBody: 'Code : licence MIT. Histoires et textes originaux : CC BY 4.0. Étoiles : HYG (CC BY-SA 4.0). Galaxies : OpenNGC (CC BY-SA 4.0). Constellations : d3-celestial (BSD-3). Textures des planètes : Solar System Scope (CC BY 4.0). Musique : « Frozen Star » de Kevin MacLeod (incompetech.com), CC BY 4.0. Moteur 3D : three.js (MIT). Narration : générée localement avec NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) et stockée en MP3 locaux.',
+    creditBody: 'Code : écrit avec l\'aide d\'une IA sous direction humaine (licence MIT). Histoires et textes originaux : CC BY 4.0. Étoiles : HYG (CC BY-SA 4.0). Galaxies : OpenNGC (CC BY-SA 4.0). Constellations : d3-celestial (BSD-3). Textures des planètes : Solar System Scope (CC BY 4.0). Musique : « Frozen Star » de Kevin MacLeod (incompetech.com), CC BY 4.0. Moteur 3D : three.js (MIT). Narration : générée localement avec NVIDIA Magpie TTS Multilingual (NVIDIA Open Model License) et stockée en MP3 locaux.',
     bodies: {
       sun: { n: 'Soleil', tag: 'Notre étoile la plus proche', f: [
         'Le Soleil est une étoile : une boule géante de gaz chaud, surtout de l\'hydrogène et de l\'hélium.',
@@ -2199,7 +2199,7 @@ export const T = {
     genericStar: 'نجم. سافر ضوؤه طويلاً حتى وصل إلى هنا.', genericMoon: 'قمر. يدور حول كوكب.',
     genericGalaxy: ['هذه مجرة: عائلة من مئات المليارات من النجوم، كمدينة من النجوم تطفو في الفضاء.', 'بين مجرة وأخرى ملايين السنين الضوئية من فضاء شبه خال.'],
     distLead: 'تقع على بعد نحو ', distLY: ' سنة ضوئية.',
-    creditBody: 'الشيفرة: رخصة MIT. القصص والنصوص الأصلية: CC BY 4.0. النجوم: HYG (CC BY-SA 4.0). المجرات: OpenNGC (CC BY-SA 4.0). الأبراج: d3-celestial (BSD-3). صور الكواكب: Solar System Scope (CC BY 4.0). الموسيقى: «Frozen Star» لِـ Kevin MacLeod (incompetech.com)، CC BY 4.0. محرك ثلاثي الأبعاد: three.js (MIT). السرد الصوتي: مُولَّد محلياً باستخدام NVIDIA Magpie TTS Multilingual (رخصة NVIDIA المفتوحة للنماذج) ومحفوظ محلياً.',
+    creditBody: 'الشيفرة: كُتبت بمساعدة الذكاء الاصطناعي بإشراف بشري (رخصة MIT). القصص والنصوص الأصلية: CC BY 4.0. النجوم: HYG (CC BY-SA 4.0). المجرات: OpenNGC (CC BY-SA 4.0). الأبراج: d3-celestial (BSD-3). صور الكواكب: Solar System Scope (CC BY 4.0). الموسيقى: «Frozen Star» لِـ Kevin MacLeod (incompetech.com)، CC BY 4.0. محرك ثلاثي الأبعاد: three.js (MIT). السرد الصوتي: مُولَّد محلياً باستخدام NVIDIA Magpie TTS Multilingual (رخصة NVIDIA المفتوحة للنماذج) ومحفوظ محلياً.',
     bodies: {
       sun: { n: 'الشمس', tag: 'أقرب نجم إلينا', f: [
         'الشمس نجم: كرة هائلة من غاز حارّ، معظمه هيدروجين وهيليوم.',

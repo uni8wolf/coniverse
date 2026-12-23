@@ -98,7 +98,7 @@ npm run dist:win      # 构建 Windows 安装包（还有 dist:mac、dist:linux�
 Coniverse 的不同部分使用不同的许可；[LICENSE.md](LICENSE.md) 逐个文件夹做了对应，
 [CREDITS.md](CREDITS.md) 列出来源、改动和声明。完整许可文本在 [LICENSES/](LICENSES/)。
 
-- 代码：Coniverse 贡献者，MIT。
+- 代码：Coniverse 贡献者——在人类的指导和审查下借助 AI 编写——MIT。
 - 原创故事与文字：Coniverse 贡献者，CC BY 4.0。
 - 恒星：[HYG Database](https://github.com/astronexus/HYG-Database)，CC BY-SA 4.0。
 - 星系：[OpenNGC](https://github.com/mattiaverga/OpenNGC)，CC BY-SA 4.0。

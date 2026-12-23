@@ -105,7 +105,7 @@ Different parts of Coniverse use different licences; [LICENSE.md](LICENSE.md) ma
 [CREDITS.md](CREDITS.md) lists the sources, changes and notices. Full licence texts are in
 [LICENSES/](LICENSES/).
 
-- Code: Coniverse contributors, MIT.
+- Code: Coniverse contributors — written with AI assistance under human direction and review — MIT.
 - Original stories and text: Coniverse contributors, CC BY 4.0.
 - Stars: [HYG Database](https://github.com/astronexus/HYG-Database), CC BY-SA 4.0.
 - Galaxies: [OpenNGC](https://github.com/mattiaverga/OpenNGC), CC BY-SA 4.0.

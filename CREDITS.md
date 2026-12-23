@@ -3,10 +3,13 @@
 Coniverse is an original project. This file lists who made what, where third-party material comes
 from, what was changed, and which licence applies. The licence map is in [LICENSE.md](LICENSE.md).
 
-## Code
+## Code and AI assistance
 
-The original code was written by the Coniverse contributors and is licensed under the MIT License
-(see [LICENSES/MIT.txt](LICENSES/MIT.txt)).
+The original code was written by Coniverse contributors — the project owner and AI coding assistants.
+AI-generated code was produced under human direction, review and editing. The code is licensed under
+the MIT License (see [LICENSES/MIT.txt](LICENSES/MIT.txt)); because copyright rules for AI-generated
+material differ between countries and may not protect purely AI-generated portions, the licence
+applies to the extent of the contributors' rights.
 
 ## Original stories and written text
 
@@ -72,7 +75,7 @@ mono 48 kb/s MP3 with ffmpeg). The model and its NanoCodec decoder come from Hug
 ## Licence texts
 
 - [LICENSE.md](LICENSE.md) — the file-by-file licence map
-- [LICENSES/MIT.txt](LICENSES/MIT.txt) — Coniverse code
+- [LICENSES/MIT.txt](LICENSES/MIT.txt) — Coniverse code (with the AI-assistance note)
 - [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) — original stories and text, textures, music
 - [LICENSES/CC-BY-SA-4.0.txt](LICENSES/CC-BY-SA-4.0.txt) — HYG and OpenNGC-derived data
 - [LICENSES/BSD-3-Clause-d3-celestial.txt](LICENSES/BSD-3-Clause-d3-celestial.txt) — d3-celestial
