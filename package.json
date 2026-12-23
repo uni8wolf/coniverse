@@ -1,0 +1,97 @@
+{
+  "name": "coniverse",
+  "version": "0.0.1",
+  "private": true,
+  "description": "A local website for children that zooms from Earth to the edge of the observable universe.",
+  "author": "Coniverse contributors",
+  "type": "module",
+  "main": "electron/main.mjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serve.mjs --open",
+    "serve": "node serve.mjs",
+    "electron": "electron .",
+    "test": "node --test",
+    "smoke": "node tools/smoke.mjs",
+    "dist": "electron-builder",
+    "dist:mac": "electron-builder --mac dmg --x64 --arm64",
+    "dist:win": "electron-builder --win nsis --x64",
+    "dist:linux": "electron-builder --linux AppImage --x64"
+  },
+  "build": {
+    "appId": "org.coniverse.app",
+    "productName": "Coniverse",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "index.html",
+      "style.css",
+      "src/**/*",
+      "data/**/*",
+      "vendor/**/*",
+      "assets/textures/**/*",
+      "assets/music/**/*",
+      "assets/audio/**/*",
+      "electron/**/*",
+      "server.mjs",
+      "package.json",
+      "LICENSE.md",
+      "CREDITS.md",
+      "LICENSES/**/*"
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.education",
+      "icon": "build/icon.png",
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "${productName}-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Coniverse"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Education",
+      "icon": "build/icon.png",
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "dmg": {
+      "title": "Coniverse"
+    }
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}

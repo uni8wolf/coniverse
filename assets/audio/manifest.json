@@ -1,0 +1,3934 @@
+{
+ "voices": {
+  "zh": "Sofia",
+  "en": "Aria",
+  "ja": "Sofia",
+  "de": "Sofia",
+  "es": "Sofia",
+  "fr": "Sofia",
+  "ar": "Sofia"
+ },
+ "rate": null,
+ "files": {
+  "assets/audio/ar/ariel.mp3": {
+   "text": "fabdf14a94ecb7eae2da1a9c4a2d1fb0c775fca5",
+   "bytes": 17660,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/asteroids.mp3": {
+   "text": "d5991992ff66a7767c8ce5b24babca9c21eed3fb",
+   "bytes": 108380,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/callisto.mp3": {
+   "text": "31e652b48d23426560a7805a7b7455dbdc38122c",
+   "bytes": 40988,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/ceres.mp3": {
+   "text": "afca26cc3898b52296c7cd7f8c11b7074a01a342",
+   "bytes": 46028,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/charon.mp3": {
+   "text": "832e4efc1831ce5642f81870479e7e652904d77b",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/deimos.mp3": {
+   "text": "bb251c8ad42a7d69b0a95f765852d4cff205128d",
+   "bytes": 17084,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/dione.mp3": {
+   "text": "c77a6dc50f1a1e6a0e7b76ce746ddba9bdb2824a",
+   "bytes": 17372,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/earth.mp3": {
+   "text": "b17f59bc51247c81e652a410ecd21426f3742f05",
+   "bytes": 73100,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/enceladus.mp3": {
+   "text": "b4bfc2d6c27732e22252d45a9cd0bb61cfa2f216",
+   "bytes": 20972,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/europa.mp3": {
+   "text": "d65c11355b072c7a86e49cf7a34653f366cb34ee",
+   "bytes": 51068,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g0209.mp3": {
+   "text": "01f032da53e53ec63b3f823b90805e25de0d7358",
+   "bytes": 75836,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g0224.mp3": {
+   "text": "143c82f16198e1f7a8905f1fce4bd3ad886bc137",
+   "bytes": 152444,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g0253.mp3": {
+   "text": "daf7e76474351288b7aafd3c8ea34a53e99f7e05",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g0292.mp3": {
+   "text": "ff9ee45735b08e57571c382a3966a60820bdb641",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g0598.mp3": {
+   "text": "1214512a8234ef4bf1ab1ba55a03e6ac856cb65e",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g2403.mp3": {
+   "text": "95ecefed08dc24b5d9db4586ca742d08d348305a",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g3031.mp3": {
+   "text": "5e2d54921dfda00155b0b85ed905d88ce2225359",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g3034.mp3": {
+   "text": "128d55d58945dbd4e8b3dd4b5a34102613d2cd8c",
+   "bytes": 68348,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g4258.mp3": {
+   "text": "9ccd36bbaf468aea8233a61eda4eaff2dc3ee302",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g4486.mp3": {
+   "text": "1c9a64b4e661014179f3fc65ae7d6500055a1222",
+   "bytes": 74972,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g4594.mp3": {
+   "text": "f04291e0b9c589f29c0c83dc8f72cf6343817c6d",
+   "bytes": 56108,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g5128.mp3": {
+   "text": "801bdd9c8a6b74e0f0f0cceb1bd4570bf20f30d0",
+   "bytes": 64892,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g5194.mp3": {
+   "text": "3e86a465395e5f787d7eff3974a1b9643d8ce81f",
+   "bytes": 55532,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g5457.mp3": {
+   "text": "139ff4387786149b4543495269068c9d35186448",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/g6822.mp3": {
+   "text": "9935836f1a39ef1fc5c278162eab7e019f87d19f",
+   "bytes": 66620,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/ganymede.mp3": {
+   "text": "86b5db3e15ceb522e77c784d59919a277c1cd2f7",
+   "bytes": 38540,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/halley.mp3": {
+   "text": "1c393f552d8559bed58cb635eac5b8b99c24f821",
+   "bytes": 88652,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/iapetus.mp3": {
+   "text": "05d9f9e6ce21fbc1fe46cd786c7be84e37df5cae",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/io.mp3": {
+   "text": "6a6dadf8d8d2399820b9a19e57af8fb570ce8d18",
+   "bytes": 56252,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/jupiter.mp3": {
+   "text": "6a28b770b44f6733eec0eced23940b2735ff6c06",
+   "bytes": 79148,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/kuiper.mp3": {
+   "text": "9d001858f3b68d86749e662dbf2830233c568609",
+   "bytes": 94988,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/mars.mp3": {
+   "text": "4cf62ea0a5937f6e3d61c3f1d8778bf1f73f0527",
+   "bytes": 66908,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/mercury.mp3": {
+   "text": "f426fa76dbdc84fa68ce053419c34edf356ff103",
+   "bytes": 97580,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/milkyway.mp3": {
+   "text": "15f25255717ab373512b971bfb941e4ab4fe5e33",
+   "bytes": 92828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/mimas.mp3": {
+   "text": "b94af17774b94d307b36eb3a3bb5a57bab4aca83",
+   "bytes": 15932,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/miranda.mp3": {
+   "text": "089cf3943ee9ee03234b79c8405bb2a23db944a6",
+   "bytes": 51356,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/moon.mp3": {
+   "text": "c4318469180d6f3fcfba64f0bd683a2826691465",
+   "bytes": 71660,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/neptune.mp3": {
+   "text": "979406c3442360836f8ec93d366338109b99b27b",
+   "bytes": 142940,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/oberon.mp3": {
+   "text": "9cd60d2c12f24cfe6c28c82c5af91ae21a169766",
+   "bytes": 17804,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/phobos.mp3": {
+   "text": "caf3f4e9d75b24248eadb079f7a3f9099c549999",
+   "bytes": 15356,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/pluto.mp3": {
+   "text": "0aac73e95c85b9361e39c57124403eeb07fe7d8a",
+   "bytes": 170588,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/proteus.mp3": {
+   "text": "61bfd671617a557184b351d7cd2f4c73fe1a3e81",
+   "bytes": 17660,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/rhea.mp3": {
+   "text": "8c376a4726360ff45eeadbcb218f4afb521ca0a9",
+   "bytes": 15356,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s0.mp3": {
+   "text": "5bfae9d572f3c222a4b3fe826e11cf1d14151127",
+   "bytes": 100028,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1046.mp3": {
+   "text": "98a598076584b49e516f812762922dbbd75aa2a8",
+   "bytes": 43436,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s107.mp3": {
+   "text": "950d60ec7ef534bcc43c01d238caf9df166195de",
+   "bytes": 45164,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1125.mp3": {
+   "text": "b1c6ac9969956b6034320001fba3a5a98b694198",
+   "bytes": 44876,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1174.mp3": {
+   "text": "9e44c9ee83a7ca9105d3643bcaad173f6bd2b5e3",
+   "bytes": 47756,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1358.mp3": {
+   "text": "e09e8a17a96c316dcd6ac6e7597e68bc1f549b81",
+   "bytes": 51356,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1505.mp3": {
+   "text": "2eff594e3bed96a0bb8fa710d12567362cbe572f",
+   "bytes": 44876,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1579.mp3": {
+   "text": "ef4bd43f939171cc1fc1527051f5341a18b3f0ee",
+   "bytes": 50204,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1724.mp3": {
+   "text": "106c14789383043edf41f6f44983f7d0a19e77fa",
+   "bytes": 52940,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1744.mp3": {
+   "text": "1a9d47c57ea90178d533f783ea74c73899178094",
+   "bytes": 65180,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s1759.mp3": {
+   "text": "a6ca24b6254ffb80f2e475b60fc5637baeb870d8",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2089.mp3": {
+   "text": "aab53d1e8c44c0fd32184fb207dae9f0c64cf7e2",
+   "bytes": 111836,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2301.mp3": {
+   "text": "9042fe3430ddd8c1b65765a38deddc4cf6d21439",
+   "bytes": 46316,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2353.mp3": {
+   "text": "8f70d26162f694a2b82573b9302997b491db2ce8",
+   "bytes": 46316,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2476.mp3": {
+   "text": "065b78899e51711620d52e44416d4122ffbec3b7",
+   "bytes": 98156,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s252.mp3": {
+   "text": "33e8d46eca2835818ab8d3d027c1c79c9a3c9bbf",
+   "bytes": 47900,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s258.mp3": {
+   "text": "6bd4bcca53d81d9e0af5508af118dc3c71dbcecc",
+   "bytes": 45740,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s259.mp3": {
+   "text": "c820db3c56e1a70545234907b91c80f30de03740",
+   "bytes": 52652,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2817.mp3": {
+   "text": "38e71294c26b76b7b24db9ea40c752e24b73b6f1",
+   "bytes": 49916,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2905.mp3": {
+   "text": "e00b083eadfaa36296e191f40d7e502b420d12d2",
+   "bytes": 49916,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s2960.mp3": {
+   "text": "8d1fe05402e81dced24e7c13c11425f4e42d66c9",
+   "bytes": 42428,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s3932.mp3": {
+   "text": "5ee635de7c8df791d198b09f513be5edce4da77e",
+   "bytes": 41564,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4268.mp3": {
+   "text": "b7c7ee1d5447f1edc38918b42dc0379a0ac0e838",
+   "bytes": 1964,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4496.mp3": {
+   "text": "93827c4fe6e662a6020e6b0b2f5bf308eb956078",
+   "bytes": 40988,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4504.mp3": {
+   "text": "9f74747c2f5c617e0f39e24cf7181f3ca77e0622",
+   "bytes": 46604,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4512.mp3": {
+   "text": "99b8edab99fa131d88c0716beeb372c9d252ae04",
+   "bytes": 44588,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4523.mp3": {
+   "text": "3682bb5d48353d33df571862b119e998b3afd5f7",
+   "bytes": 46892,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4758.mp3": {
+   "text": "d47882a4fb5879e9fd33a6ba6afa5bf4dcb9d985",
+   "bytes": 47180,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s4799.mp3": {
+   "text": "2b78abfea0a90602bb6f7ffd7642eee3d5b8f1a1",
+   "bytes": 40412,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s5029.mp3": {
+   "text": "1c5948a23c43be06aa5c17d65f8979489ff3ac82",
+   "bytes": 59708,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s513.mp3": {
+   "text": "ea3f667c1074f81c085c09cc46f053d1677d2cb3",
+   "bytes": 50492,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s5195.mp3": {
+   "text": "39ebe943a6a038e1fb4e842bcaae3cc86c786dae",
+   "bytes": 46028,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s5300.mp3": {
+   "text": "52d7ed0f355796eb6f5c17a5c6ab37cd2a0ea59e",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s5386.mp3": {
+   "text": "625ea0d8e6272bd66b71bccb4d3c7857cad0c669",
+   "bytes": 94268,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s5435.mp3": {
+   "text": "53a95dbcbd38ec4279b536c4fa53968d5cc820c4",
+   "bytes": 40988,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s5436.mp3": {
+   "text": "71a1bf36320002f6b4a5c4863ade2eb249877afc",
+   "bytes": 79724,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6109.mp3": {
+   "text": "1abe128b434eaa0e6e778fc4a5da60e554616b02",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6116.mp3": {
+   "text": "f13e027922dae5c951b5768b67af6f1b59afb0e1",
+   "bytes": 47756,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6385.mp3": {
+   "text": "8c69beacbbf12a2f18439f8e11e3183ee8527324",
+   "bytes": 45164,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6690.mp3": {
+   "text": "f2b86c1497b76086339487041424cc7e06c49b80",
+   "bytes": 64172,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6955.mp3": {
+   "text": "996c5ba76223b83d28f2a41ba13fa211aaf2fe1b",
+   "bytes": 100892,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6985.mp3": {
+   "text": "f149bfd1491d859d9f5279b2f990a7d8ca92a130",
+   "bytes": 52364,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s6986.mp3": {
+   "text": "1296452e2984b501645d7728fb9a78acf1a914b8",
+   "bytes": 47900,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s7050.mp3": {
+   "text": "65bce2d1a2a06e20a0dacff5879965af8d12a700",
+   "bytes": 45452,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s7359.mp3": {
+   "text": "cf2b39c193d37c76e6d1fcfe763c5da69be12df7",
+   "bytes": 45740,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s7485.mp3": {
+   "text": "c07e64396d4618b428546470ecdb17c879cf233a",
+   "bytes": 98156,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s782.mp3": {
+   "text": "79ca1b1a84d788f3b0c6ba4ba2c35b3e7ae8594e",
+   "bytes": 74396,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s7846.mp3": {
+   "text": "3283846e6cee4b6a67bddcc3d32e204da26fe4fe",
+   "bytes": 74972,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s800.mp3": {
+   "text": "3aacbb50881455482d6e825fe65df933a4bad51a",
+   "bytes": 43724,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s8061.mp3": {
+   "text": "458f202ce98497a0d6ba823fcf0602cf9ccb62fc",
+   "bytes": 50492,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s8252.mp3": {
+   "text": "489fdaffb716aa3ee6d3e092caf1bc57825866d4",
+   "bytes": 50780,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s8483.mp3": {
+   "text": "9b8ffd075444d3a8636c8d5c32cdf07b30ff5651",
+   "bytes": 43724,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s8665.mp3": {
+   "text": "ad485b22d5ba713d4569f666117c528dd53d2e05",
+   "bytes": 49052,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s8714.mp3": {
+   "text": "0c95a42545700e32657e53983445a22f221b7a65",
+   "bytes": 42428,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s9015.mp3": {
+   "text": "16ff6885cdd176b6ba73a69032b7ff27b18be0c4",
+   "bytes": 49340,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s9086.mp3": {
+   "text": "1ef5ce5771120c45fc71b23e1b65bea1441284c0",
+   "bytes": 43292,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s9088.mp3": {
+   "text": "fbd42009187daf0938d2ac066f6efa39e6e71afa",
+   "bytes": 55244,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s9170.mp3": {
+   "text": "a0bca7bb400c67d0f91e902e301998d85573ab9d",
+   "bytes": 44300,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/s9176.mp3": {
+   "text": "63e6dcb509322efbf8bda8e446abc66a97e66658",
+   "bytes": 39116,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/saturn.mp3": {
+   "text": "3e03e3ba0a309d836e065c0f5b09da9be6bb9a42",
+   "bytes": 86204,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/sun.mp3": {
+   "text": "00c745bdfa20d07adba6d73dd1f902c893c2feb5",
+   "bytes": 93980,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/tethys.mp3": {
+   "text": "8638de207e4120388f3aeecbaa9aef57d8e80288",
+   "bytes": 18092,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/titan.mp3": {
+   "text": "62e9dd909a0f55f6308556fb27a21ad12d2283e8",
+   "bytes": 44300,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/titania.mp3": {
+   "text": "81a1fee87087cb1f172575f5648902a6c6d16779",
+   "bytes": 17660,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/triton.mp3": {
+   "text": "7dbd8d0788dcef07135208011be51b03449274b5",
+   "bytes": 51644,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/umbriel.mp3": {
+   "text": "a38ccd9d2c9199ef53ed70d527b9a9d97f2532c1",
+   "bytes": 17660,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/universe.mp3": {
+   "text": "b5217e235c18c8baa30d5c3eac9b8afadee023d0",
+   "bytes": 87212,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/uranus.mp3": {
+   "text": "92441c87b7d5bccbfd2bf96a9293f6a0e118b2c3",
+   "bytes": 115436,
+   "voice": "Sofia"
+  },
+  "assets/audio/ar/venus.mp3": {
+   "text": "5db8aad5eee62f80b218141cac02737e525386fe",
+   "bytes": 126236,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/ariel.mp3": {
+   "text": "79c7b172211fe87eb03cade7e03f187e3b1a1843",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/asteroids.mp3": {
+   "text": "e5603428f469ede6e1965f19113af511b493a767",
+   "bytes": 117884,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/callisto.mp3": {
+   "text": "1db8bafaffc627b5159bbad4980a7e05a252738e",
+   "bytes": 51932,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/ceres.mp3": {
+   "text": "9685f437660d1936ab303f1c311d1a0b35d0b881",
+   "bytes": 48188,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/charon.mp3": {
+   "text": "0ab750f2654a76d34e1746e1052205bcda50e2e2",
+   "bytes": 52364,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/deimos.mp3": {
+   "text": "aee01d4bb1a7b7bf6ca9806643e42c2ba21c2d88",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/dione.mp3": {
+   "text": "0f1aebde7bf126d309e5f876cf919f90cbffcea3",
+   "bytes": 22268,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/earth.mp3": {
+   "text": "aad9748832295dcda2a0ef9fed561b63e037e6d1",
+   "bytes": 103628,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/enceladus.mp3": {
+   "text": "d2060c7d87e1f1886c13a0b449822be1f870472d",
+   "bytes": 23996,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/europa.mp3": {
+   "text": "9211cda7fc334ffddb210b91f3c1064c3e998ea1",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g0209.mp3": {
+   "text": "d9edfe55a58fe9db76e4ab8cf28e4ae529620cc6",
+   "bytes": 101756,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g0224.mp3": {
+   "text": "1715359dcd0ccd4e58b6962bcf623aad050ae2b3",
+   "bytes": 205148,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g0253.mp3": {
+   "text": "044cda0b5a33ecdb52da2cb59e53aedb7cd90445",
+   "bytes": 84188,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g0292.mp3": {
+   "text": "162189d6221fafd2d0b6f943f8ae2ca9b4e49eb1",
+   "bytes": 85916,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g0598.mp3": {
+   "text": "0e6da9777a30bb4701e7c5daf4e89da294df9123",
+   "bytes": 77564,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g2403.mp3": {
+   "text": "f058bdd6f32d6370637d17a7afa2913d7e9b5e7c",
+   "bytes": 87500,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g3031.mp3": {
+   "text": "86462cb587a7728f6368e5b6d8768ee38b1eda53",
+   "bytes": 60716,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g3034.mp3": {
+   "text": "f2806118959e40fc48afa5b441498d098ae429f0",
+   "bytes": 77708,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g4258.mp3": {
+   "text": "98748a50d9147758cb586944078f902723b6096c",
+   "bytes": 71660,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g4486.mp3": {
+   "text": "2fd162ecacf56507ec1cda69ce255d5596c12809",
+   "bytes": 101756,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g4594.mp3": {
+   "text": "85cdcd521bec932b2365d67a0fe9572ac0c22a5b",
+   "bytes": 66908,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g5128.mp3": {
+   "text": "5ccfbdf42aaf03c78eba9c4d2bf9f4d7c3b1137e",
+   "bytes": 80876,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g5194.mp3": {
+   "text": "1a263595a25ac5b4c39fd8a46dd955e9b0820a09",
+   "bytes": 72524,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g5457.mp3": {
+   "text": "3210a9366ed2e0c6e4750b0e739d349839c25876",
+   "bytes": 81452,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/g6822.mp3": {
+   "text": "ede4cc5facab4eeb07a72e9a98a658187d4f85f5",
+   "bytes": 84764,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/ganymede.mp3": {
+   "text": "28343104365e4c3ed5419ce24c81401dc44e3cc2",
+   "bytes": 48188,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/halley.mp3": {
+   "text": "4a9e59d161b5185e87016222e14d61ba39f9537d",
+   "bytes": 117596,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/iapetus.mp3": {
+   "text": "ecf869694115480d27ffe408aede779a8c2bb913",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/io.mp3": {
+   "text": "78363e5e1c79bb827fae438e7c03c2dbb1ca2a91",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/jupiter.mp3": {
+   "text": "bc65f6fc5e61153f87935d6b0165f3a24fdd210a",
+   "bytes": 91100,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/kuiper.mp3": {
+   "text": "bde4bba93e30ca16798072affa3a48c76d6537be",
+   "bytes": 96428,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/mars.mp3": {
+   "text": "bdba0c537644531766e4989655c1dfada05a945d",
+   "bytes": 85052,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/mercury.mp3": {
+   "text": "df1e2462260577e432985f94da607207db1ebe3b",
+   "bytes": 158636,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/milkyway.mp3": {
+   "text": "a57722dadbba7b5dd3b3102247da5475a1be723c",
+   "bytes": 115148,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/mimas.mp3": {
+   "text": "26d4c32cbccd7abffb2c1281b3c52bf7e1123701",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/miranda.mp3": {
+   "text": "a679ecb574954ac84fd2aa051115b1c505e3f92b",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/moon.mp3": {
+   "text": "a1e3b58adfdf8df68497e1aba0a23dc917a751ec",
+   "bytes": 93980,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/neptune.mp3": {
+   "text": "198f63fd08ef59e70f506e27cb24f4075d3990f0",
+   "bytes": 189740,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/oberon.mp3": {
+   "text": "4b95043877243b29878a51bef3e9d10d83436de9",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/phobos.mp3": {
+   "text": "36a8f7fc6da834f4f1fb55f60cf38d59332ab21d",
+   "bytes": 21836,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/pluto.mp3": {
+   "text": "15ab5429ebcc98077766fdea40ef683944117918",
+   "bytes": 190028,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/proteus.mp3": {
+   "text": "2606cb709e3d5e6b678308d05cf0ed252dfe4dd0",
+   "bytes": 24572,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/rhea.mp3": {
+   "text": "bdeec880cd7cea7c03ccb4cc55a2086867fbe132",
+   "bytes": 23132,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s0.mp3": {
+   "text": "442a19c5398eb301b1ede94ac06d385424382739",
+   "bytes": 110684,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1046.mp3": {
+   "text": "8fba074f3a6ad81e2ede8613ab0ba3f38cb74548",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s107.mp3": {
+   "text": "4646320738b6f96fc3ae5287e83bc4ef2b28825f",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1125.mp3": {
+   "text": "7fbe7e74deb7c7565fdbfb8a4379dccc5385a6cf",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1174.mp3": {
+   "text": "872907ff2909f80ca668c7c48838d7b2c0a56980",
+   "bytes": 56108,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1358.mp3": {
+   "text": "bc6fe3e80d82d4698c18480e16ce423aae8bee9d",
+   "bytes": 52652,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1505.mp3": {
+   "text": "6f7c89e0de18604fcdd2a502c8e1d22c76717d60",
+   "bytes": 65756,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1579.mp3": {
+   "text": "1c390446c44c235a761790cdeb38ff5b14585fbb",
+   "bytes": 57404,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1724.mp3": {
+   "text": "bc924821135982a126874656803e542fa5f893bf",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1744.mp3": {
+   "text": "c29c77b070f46472f0f16fcd46c5514b0beb4fee",
+   "bytes": 75836,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s1759.mp3": {
+   "text": "7a3b29de19ecced86e4907ae9464c0c9bd0908a3",
+   "bytes": 65756,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2089.mp3": {
+   "text": "9353de3b8ecb3ff9268f73352d3981dc6ebab077",
+   "bytes": 134300,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2301.mp3": {
+   "text": "2ce7114e2b2295ec1cd4804f2c0ccaef4d2d554e",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2353.mp3": {
+   "text": "37e857c7b72c6ca6733555094cb2a3f58021315b",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2476.mp3": {
+   "text": "044102b40ccc85f48bf64c6ff627c18bb3559f16",
+   "bytes": 95564,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s252.mp3": {
+   "text": "7ac5a892174858d9f70da1a44441cc8793645aa2",
+   "bytes": 62156,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s258.mp3": {
+   "text": "5a74b51bed28afa0ca7d16dd9e3ae15e283cc175",
+   "bytes": 56540,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s259.mp3": {
+   "text": "1cc357f550cd6e0fbd1946ca0fabc66864a55019",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2817.mp3": {
+   "text": "0247267235edd7023b39124a449578d0650cddad",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2905.mp3": {
+   "text": "5ff67f3665b355d9db8b2a42f0fba1dc8b6642b6",
+   "bytes": 56540,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s2960.mp3": {
+   "text": "0af625d73da96bbea4cbac7d472be3735bd1ff15",
+   "bytes": 46316,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s3932.mp3": {
+   "text": "2f4a72586b7d24e5f59a6421b512cc6651ba54ae",
+   "bytes": 44012,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4268.mp3": {
+   "text": "45fc968a486736177572c9626ab53a386b2244d0",
+   "bytes": 72812,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4496.mp3": {
+   "text": "132db989f042884d5ffd42ff81ecc0feb9da4a19",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4504.mp3": {
+   "text": "ca7197b456db9b58c7e050ce8819acd40333440c",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4512.mp3": {
+   "text": "193b04f49d37c76c092be1260167bf6a316dfd13",
+   "bytes": 57404,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4523.mp3": {
+   "text": "6ffb27d0b659229ea62105259495bd7aaa76251f",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4758.mp3": {
+   "text": "f6b09048c9c90109fa0537517e8726d97bfed897",
+   "bytes": 53228,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s4799.mp3": {
+   "text": "5c4d8c9661bf47dfdf4d04e9eda8a84aed11ee6d",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s5029.mp3": {
+   "text": "895e11c626bd572a2e45e2a5d76b5f5462f6df41",
+   "bytes": 59132,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s513.mp3": {
+   "text": "907101030cd6a7b57add0b1cd3c3ab606eac35ca",
+   "bytes": 53228,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s5195.mp3": {
+   "text": "87dc5b35c0dd4b898033814acb288901242ee603",
+   "bytes": 56540,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s5300.mp3": {
+   "text": "5ad0892af4c6cfe3cff79cbc2a3b77fa86eb5fb3",
+   "bytes": 76988,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s5386.mp3": {
+   "text": "48f5e31db57184041d1cdab7ff9d786b7e2d143e",
+   "bytes": 95564,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s5435.mp3": {
+   "text": "0d990ac84e98a18a38fdf0054dadf4b386f383db",
+   "bytes": 61868,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s5436.mp3": {
+   "text": "a40171619b4accaca40897a20557bc6a5c08761c",
+   "bytes": 89804,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6109.mp3": {
+   "text": "4a42339304d069d0d7b3aecaefc64acb6cf90427",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6116.mp3": {
+   "text": "2efc0575b28ee0364fce70808ce3a9d8d15d9351",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6385.mp3": {
+   "text": "6c670ef4257b029b6598a7570dfb41b9704ea0a7",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6690.mp3": {
+   "text": "e130c6a8c4f597dc837c232a8ac8d31d73b9e78b",
+   "bytes": 69644,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6955.mp3": {
+   "text": "b1101affd8b808fb6389f22efa8e5b704a235e18",
+   "bytes": 110684,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6985.mp3": {
+   "text": "5aac8af2277467926b2e6f0a606fc62ee323e2ca",
+   "bytes": 69932,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s6986.mp3": {
+   "text": "210a819d247066bc38c50a5d09232adcedfa41dc",
+   "bytes": 67772,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s7050.mp3": {
+   "text": "9c4a275a288b3bc316d6fc8d312bccbc4c1559f9",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s7359.mp3": {
+   "text": "c3b9af874bf2359c3e37c52f1123708d3a6ac953",
+   "bytes": 54380,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s7485.mp3": {
+   "text": "d7d7db7559bd00683fcae893bae54abae3088c3e",
+   "bytes": 118460,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s782.mp3": {
+   "text": "ba3b7ad562a4f0beed62ef15b0e5de93821ee54c",
+   "bytes": 92540,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s7846.mp3": {
+   "text": "35e78ce39dffd12e37e500bed1111a5b046b33fd",
+   "bytes": 70508,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s800.mp3": {
+   "text": "35d430e218a8325caabc04118aef6bcbd5006e76",
+   "bytes": 64172,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s8061.mp3": {
+   "text": "8b82450b1f90b25e7957152ed43d518a405f9d1c",
+   "bytes": 67484,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s8252.mp3": {
+   "text": "4add2f00ddacd37523847297ce5bc2408d1e4da9",
+   "bytes": 59996,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s8483.mp3": {
+   "text": "d5583b7ac76a14876b14ac24c73b95990c0ae925",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s8665.mp3": {
+   "text": "d163b6e9ba18845397ebd0edd997fa869dd93721",
+   "bytes": 59420,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s8714.mp3": {
+   "text": "f0210a36c06393c7418eaaaf85b6c163814f0f37",
+   "bytes": 72524,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s9015.mp3": {
+   "text": "cf32fa43aa76f1e302d1927fa2896bf032e4946c",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s9086.mp3": {
+   "text": "d3ca95463631db575e3b0f536806ef9c8d3aa419",
+   "bytes": 65180,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s9088.mp3": {
+   "text": "8f3bcfdeec5d0abf423397a6251733063883f885",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s9170.mp3": {
+   "text": "138dcfeedfac5a9b5c02182368460c3418454459",
+   "bytes": 59996,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/s9176.mp3": {
+   "text": "d927d4eceb35fcea13ad148ed94bcce8eb9252c6",
+   "bytes": 62732,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/saturn.mp3": {
+   "text": "7091a99dd97f58579763b100973677c88f4f62e3",
+   "bytes": 97580,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/sun.mp3": {
+   "text": "8f700d76521828455fe4643a4aa3bb00c49c898c",
+   "bytes": 112268,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/tethys.mp3": {
+   "text": "8b90a820530968c3286fc1c30665d1e4677919a6",
+   "bytes": 20972,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/titan.mp3": {
+   "text": "763d5290d0d8d13ec0f5d7d19cd5265a65091537",
+   "bytes": 42428,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/titania.mp3": {
+   "text": "74e7d2fa884d420bb64a28a92a1d5e84cd6a2462",
+   "bytes": 22556,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/triton.mp3": {
+   "text": "4623089c78bc3bbe2c2f71a02a069879b8547fd3",
+   "bytes": 53516,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/umbriel.mp3": {
+   "text": "2d36465a5c2b19db44b6079ce77cb8d458c54d64",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/universe.mp3": {
+   "text": "a467c9b29bc6c35a65ffd022945bc5c5693cfe72",
+   "bytes": 113996,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/uranus.mp3": {
+   "text": "5f43a9f7154c34eb58f7dc2a3145b78784e3d162",
+   "bytes": 161660,
+   "voice": "Sofia"
+  },
+  "assets/audio/de/venus.mp3": {
+   "text": "fb8f96f76219ee8fb88310aacf51799dcab15342",
+   "bytes": 153020,
+   "voice": "Sofia"
+  },
+  "assets/audio/en/ariel.mp3": {
+   "text": "6eeb1bc2b790c83d103832b3124518ad0748a814",
+   "bytes": 16796,
+   "voice": "Aria"
+  },
+  "assets/audio/en/asteroids.mp3": {
+   "text": "0fc4866eefaf060a882c7f84360ae097e6b2d69c",
+   "bytes": 99164,
+   "voice": "Aria"
+  },
+  "assets/audio/en/callisto.mp3": {
+   "text": "5abfcd042e52a02bed04465c36e6cfcbc5c36028",
+   "bytes": 41276,
+   "voice": "Aria"
+  },
+  "assets/audio/en/ceres.mp3": {
+   "text": "70223a19f1dff648bbb4c9f3e47a0cc17ca928a2",
+   "bytes": 38540,
+   "voice": "Aria"
+  },
+  "assets/audio/en/charon.mp3": {
+   "text": "69458f3d108f882453101276f162637dc51216a2",
+   "bytes": 43724,
+   "voice": "Aria"
+  },
+  "assets/audio/en/deimos.mp3": {
+   "text": "8514efa8209cddd8bce1d86bac8f1b5a624bb1a8",
+   "bytes": 17084,
+   "voice": "Aria"
+  },
+  "assets/audio/en/dione.mp3": {
+   "text": "55678a914cd0736fff909057bf5d33f4f6966f82",
+   "bytes": 17804,
+   "voice": "Aria"
+  },
+  "assets/audio/en/earth.mp3": {
+   "text": "9f916b6fe3b52b27275e5ca2662ca067d7a924da",
+   "bytes": 143516,
+   "voice": "Aria"
+  },
+  "assets/audio/en/enceladus.mp3": {
+   "text": "b10eaf5f746a0b8570554465e85ec008c3cb48e8",
+   "bytes": 17804,
+   "voice": "Aria"
+  },
+  "assets/audio/en/europa.mp3": {
+   "text": "8a216acaa95f686b26e59e9e1db396b9cef2ebe8",
+   "bytes": 57980,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g0209.mp3": {
+   "text": "e3e4ce24302552f19b52fa041f2dc63f3c4fe9f4",
+   "bytes": 85052,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g0224.mp3": {
+   "text": "1e733ad60b0b9706b487aa2651c18cb07f5c5549",
+   "bytes": 152444,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g0253.mp3": {
+   "text": "c02a89d1b4ebb330d14880865b4d97e8d050a91c",
+   "bytes": 77996,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g0292.mp3": {
+   "text": "155a68a508ab8a6ed70c9e12820fe9297da2e23e",
+   "bytes": 60716,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g0598.mp3": {
+   "text": "cac4b1e2d089b96681e093288043ffab94b4c3f8",
+   "bytes": 67772,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g2403.mp3": {
+   "text": "17304a0a5a7fef00d39ce0e688e41e7b64fbfadc",
+   "bytes": 86348,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g3031.mp3": {
+   "text": "527b701927775e497b1a2163ed44fcc84f91c39f",
+   "bytes": 44012,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g3034.mp3": {
+   "text": "4de6200643faebbfa7c23942d70eb7a7a37da890",
+   "bytes": 86924,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g4258.mp3": {
+   "text": "b998b5e940fc0ee1a13d9f3620ac65352161dcb2",
+   "bytes": 79148,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g4486.mp3": {
+   "text": "d0b2863ccb28632561b63cd3c1c965ea3069a856",
+   "bytes": 82028,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g4594.mp3": {
+   "text": "da496c4171bc561b88b2342f5d0904fc0bd61b6a",
+   "bytes": 52940,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g5128.mp3": {
+   "text": "50006484eddc6542d3eac304f595b88ed82ac9d6",
+   "bytes": 74684,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g5194.mp3": {
+   "text": "8443c333a28b78a195ee4f5ac6daf30cac967a69",
+   "bytes": 63884,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g5457.mp3": {
+   "text": "42a8d5d1f08be0a4f00240911b8cf40194c39472",
+   "bytes": 81740,
+   "voice": "Aria"
+  },
+  "assets/audio/en/g6822.mp3": {
+   "text": "cc223961beb52edfd51955280d40e2f19fe4a667",
+   "bytes": 75260,
+   "voice": "Aria"
+  },
+  "assets/audio/en/ganymede.mp3": {
+   "text": "2a84f3733f82b75366f27277d16996ad3a0da193",
+   "bytes": 37676,
+   "voice": "Aria"
+  },
+  "assets/audio/en/halley.mp3": {
+   "text": "c49ec797a2998aade395e56c3c4ed3a069e6f4c8",
+   "bytes": 92252,
+   "voice": "Aria"
+  },
+  "assets/audio/en/iapetus.mp3": {
+   "text": "b8e5d893109dfe9445a9f42f6a489a8123416557",
+   "bytes": 53804,
+   "voice": "Aria"
+  },
+  "assets/audio/en/io.mp3": {
+   "text": "92358a82bb0405467b789c731db412fa2daae00b",
+   "bytes": 47468,
+   "voice": "Aria"
+  },
+  "assets/audio/en/jupiter.mp3": {
+   "text": "0c7e2a6edbe9d742a91ef5cb6697d29865f03011",
+   "bytes": 120620,
+   "voice": "Aria"
+  },
+  "assets/audio/en/kuiper.mp3": {
+   "text": "0ebd109b1e59c15f2df254650b0ba3703ef4b589",
+   "bytes": 94988,
+   "voice": "Aria"
+  },
+  "assets/audio/en/mars.mp3": {
+   "text": "6295a433b951b3665a2f0143f90c584a39dda21d",
+   "bytes": 162524,
+   "voice": "Aria"
+  },
+  "assets/audio/en/mercury.mp3": {
+   "text": "a54f5655d8506a69374045fd2be759ca2ef8d206",
+   "bytes": 112844,
+   "voice": "Aria"
+  },
+  "assets/audio/en/milkyway.mp3": {
+   "text": "9aaf4123dc62c7ec5d3edcd85e1ed9165fa5be7b",
+   "bytes": 186716,
+   "voice": "Aria"
+  },
+  "assets/audio/en/mimas.mp3": {
+   "text": "ddc7af2d880a30186494397be542ab1897562705",
+   "bytes": 15932,
+   "voice": "Aria"
+  },
+  "assets/audio/en/miranda.mp3": {
+   "text": "a0c1f16e5e31f24ad078b62259f05b990b766eed",
+   "bytes": 45452,
+   "voice": "Aria"
+  },
+  "assets/audio/en/moon.mp3": {
+   "text": "edd5a5c1a588896de2d54caef409893364d8ea3f",
+   "bytes": 129836,
+   "voice": "Aria"
+  },
+  "assets/audio/en/neptune.mp3": {
+   "text": "4c0a2d0c4a39acd12439a3233e38e5aa69cc31fb",
+   "bytes": 150716,
+   "voice": "Aria"
+  },
+  "assets/audio/en/oberon.mp3": {
+   "text": "3e8e17370413ae67eeb1087472c05893ab0bf178",
+   "bytes": 16508,
+   "voice": "Aria"
+  },
+  "assets/audio/en/phobos.mp3": {
+   "text": "5f548249f2782f552c0cc69118a6c632a2281ebc",
+   "bytes": 17660,
+   "voice": "Aria"
+  },
+  "assets/audio/en/pluto.mp3": {
+   "text": "32ececad9a57ed6017ab7947b444317d51f9e891",
+   "bytes": 167996,
+   "voice": "Aria"
+  },
+  "assets/audio/en/proteus.mp3": {
+   "text": "f3c52699b0b5561540f132d70c22dbc93f64c7e6",
+   "bytes": 17372,
+   "voice": "Aria"
+  },
+  "assets/audio/en/rhea.mp3": {
+   "text": "48ecd170171866a893fbaeeb0f155ec70f8adeb5",
+   "bytes": 15644,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s0.mp3": {
+   "text": "5672547e5235e17264b80db941b2a6cdda5ceec7",
+   "bytes": 104492,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1046.mp3": {
+   "text": "3aac31287bd20c8beabe95fc611c18fd7b4b0e39",
+   "bytes": 56108,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s107.mp3": {
+   "text": "72b058919ee40af0aeab1873fd7dab36ac43f5a4",
+   "bytes": 53228,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1125.mp3": {
+   "text": "c52eec0c6e38354771bd1daade2ad6c5d4f19899",
+   "bytes": 50492,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1174.mp3": {
+   "text": "9d0895581e7008459ae88e5a50435beb1ab33ef5",
+   "bytes": 47180,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1358.mp3": {
+   "text": "801f496460ef7541ba110996d8553e2d39f2c1e7",
+   "bytes": 44300,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1505.mp3": {
+   "text": "15ae15f83f14e8ada08aeadfa8a77babd2209222",
+   "bytes": 46316,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1579.mp3": {
+   "text": "e0ec023486581bbec249673f5562f3ad02599d96",
+   "bytes": 47468,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1724.mp3": {
+   "text": "a543a2a6df9ce0d4d3cf43d421446953e7b93931",
+   "bytes": 50492,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1744.mp3": {
+   "text": "65bbeb561b948a549a9e93c2cdbce4c5254704f6",
+   "bytes": 52364,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s1759.mp3": {
+   "text": "a13d1d6fe9576fa6ffed9fc1d8cfdbcb2206a1af",
+   "bytes": 44012,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2089.mp3": {
+   "text": "989e65e2c7b3171b3cdd781cd5a9c90cf39e56f7",
+   "bytes": 105932,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2301.mp3": {
+   "text": "6c6ece3b6dc5d056c58099e53a58895894b2e240",
+   "bytes": 49340,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2353.mp3": {
+   "text": "f383f21cba429e2a021e3f8168c7edc8c7db8d4d",
+   "bytes": 55244,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2476.mp3": {
+   "text": "9bf324b452a0bc209dff292e533fc7e1323b0ff5",
+   "bytes": 92828,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s252.mp3": {
+   "text": "073937f27ca4d07406f3f8025ff1759d84f5dbed",
+   "bytes": 58268,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s258.mp3": {
+   "text": "31bec8af124fd2122fa87f19b7b1ac458ecdf208",
+   "bytes": 49052,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s259.mp3": {
+   "text": "6e574b5755cee52d3b7e0cbbb9f56393c1943eef",
+   "bytes": 51068,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2817.mp3": {
+   "text": "4df80ca615f2e214272179fcb5d572721a0f6ed4",
+   "bytes": 48476,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2905.mp3": {
+   "text": "927df76b0516b23af6c9eba5a1aee770c1afe1e2",
+   "bytes": 49340,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s2960.mp3": {
+   "text": "85dee6be0d0b94c7a2705ed95372b5c5c03fb80f",
+   "bytes": 43004,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s3932.mp3": {
+   "text": "e17aa476fcea6d47cf67e37c0e51fd6f83f1bedc",
+   "bytes": 40700,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4268.mp3": {
+   "text": "c5e80cd8dae6eaa8a8cfe624a7b3459ba78f1758",
+   "bytes": 60716,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4496.mp3": {
+   "text": "a88252596bde162273d730d82811b84cb30a404a",
+   "bytes": 57980,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4504.mp3": {
+   "text": "a03ac365d5633669f44540a8e0fe41fe5e516835",
+   "bytes": 49916,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4512.mp3": {
+   "text": "b4b37fd35c39edb709bd2d5e2e86316be322ad22",
+   "bytes": 50780,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4523.mp3": {
+   "text": "570d249236058ff23e11e769ff3acaf128d103ab",
+   "bytes": 56828,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4758.mp3": {
+   "text": "0644e0121b8931f2e9246da7232e551967255266",
+   "bytes": 52076,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s4799.mp3": {
+   "text": "c34902018016c25d1a4c3e5e08bfeb07145d25b8",
+   "bytes": 52940,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s5029.mp3": {
+   "text": "5b5f1df2de05126167395d207e4ddcca6ea596d4",
+   "bytes": 46316,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s513.mp3": {
+   "text": "19ba4e94a6a164a3cff6189e4594049532f8f99c",
+   "bytes": 48764,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s5195.mp3": {
+   "text": "2e782b9824b34d8543340da912d047e46f1e1718",
+   "bytes": 51644,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s5300.mp3": {
+   "text": "2596e0c0dc1d079204d6893f0c2df7a8374be808",
+   "bytes": 63020,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s5386.mp3": {
+   "text": "62047c6ee9da3627f9d09a5ff3043a802d8d605e",
+   "bytes": 128540,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s5435.mp3": {
+   "text": "c68b9dc18680e0387e1e595ef7a2644839455597",
+   "bytes": 51068,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s5436.mp3": {
+   "text": "9195a9f70e99876d0f0c3e5c3e9a27da884985ad",
+   "bytes": 80588,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6109.mp3": {
+   "text": "a6f61b2422f1b006e7f2b56a6801cd85cb00164e",
+   "bytes": 57404,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6116.mp3": {
+   "text": "2cc745e99c492bd69df637b351d308f8b63063c7",
+   "bytes": 58268,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6385.mp3": {
+   "text": "01e3229c6d837814b4f2bb67ede516d88c874dc0",
+   "bytes": 52076,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6690.mp3": {
+   "text": "bc75ec1a59cb5ac926cb8dabf01f65aaa3e4e880",
+   "bytes": 66620,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6955.mp3": {
+   "text": "79c5e9087eda1d12efaa0211a42766cb65402562",
+   "bytes": 90668,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6985.mp3": {
+   "text": "384ab4677e6cd51a4453ccc2577bdfd2035a1edb",
+   "bytes": 61580,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s6986.mp3": {
+   "text": "6a6e39b4606305ef5233da8936e3c870b7a09f7b",
+   "bytes": 60572,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s7050.mp3": {
+   "text": "7f220f1457451088db5691cb721f31e657be1c32",
+   "bytes": 59996,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s7359.mp3": {
+   "text": "6cec3874d2e8600fc591642ff4b903a1125eb57e",
+   "bytes": 49916,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s7485.mp3": {
+   "text": "3d6e44093ffdc70c7b00ecc0c546808b9f45e243",
+   "bytes": 95276,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s782.mp3": {
+   "text": "dc4985d5bfef0c621e720e7e813705641ac52def",
+   "bytes": 81740,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s7846.mp3": {
+   "text": "7245b4fea91943d879f7300f7cf758c00d1d4272",
+   "bytes": 71372,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s800.mp3": {
+   "text": "72fa1749815d749a1454aa4a11c54a4327f96632",
+   "bytes": 57692,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s8061.mp3": {
+   "text": "f252f861b5366b4901509578488d249a40b77d4d",
+   "bytes": 58556,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s8252.mp3": {
+   "text": "b60b1f2b92a6e10d49e9beac0651a6bf49dbefd2",
+   "bytes": 54956,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s8483.mp3": {
+   "text": "ee804aa1554cf227933de110c5cedaa9651efdb7",
+   "bytes": 50492,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s8665.mp3": {
+   "text": "04a2920c24eb9a6cc7d08e71bcc3d286e049c95b",
+   "bytes": 52076,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s8714.mp3": {
+   "text": "86ee654c5e588a7fc2e5ac460eb1c0155ab365af",
+   "bytes": 67196,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s9015.mp3": {
+   "text": "3f4c4ea756dcd632e365e6a7aff8a2542c395f7a",
+   "bytes": 47756,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s9086.mp3": {
+   "text": "f40f5027f58b1adbd19d8556cf4092b8997adb9d",
+   "bytes": 58844,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s9088.mp3": {
+   "text": "f79cdf6d18d452037e18e94ee2bdf4176f5cb09a",
+   "bytes": 51932,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s9170.mp3": {
+   "text": "179d34f756b3f0fa6c4b70e9e0213cee905a6a79",
+   "bytes": 55244,
+   "voice": "Aria"
+  },
+  "assets/audio/en/s9176.mp3": {
+   "text": "03df5a110b934453bae4ad40dce1634298e5aee1",
+   "bytes": 57692,
+   "voice": "Aria"
+  },
+  "assets/audio/en/saturn.mp3": {
+   "text": "d3b420f46722bbcfc4636712ea6798f109a98302",
+   "bytes": 134588,
+   "voice": "Aria"
+  },
+  "assets/audio/en/sun.mp3": {
+   "text": "d9ad47996b74db73e77ecea57631008f21e3eaea",
+   "bytes": 172172,
+   "voice": "Aria"
+  },
+  "assets/audio/en/tethys.mp3": {
+   "text": "412e65999ac8f5c45b726174d0588c0198f017fa",
+   "bytes": 17084,
+   "voice": "Aria"
+  },
+  "assets/audio/en/titan.mp3": {
+   "text": "56bda0e7868933dd9a05406915188194db4ed54b",
+   "bytes": 35660,
+   "voice": "Aria"
+  },
+  "assets/audio/en/titania.mp3": {
+   "text": "857ca66d503230c9e07bda0b69e56ac894633c32",
+   "bytes": 18092,
+   "voice": "Aria"
+  },
+  "assets/audio/en/triton.mp3": {
+   "text": "137d21dd1326a74ab8403c89006ca49f0acb07ba",
+   "bytes": 50492,
+   "voice": "Aria"
+  },
+  "assets/audio/en/umbriel.mp3": {
+   "text": "a4b8232118213d5e3ac18aef118cd00280bbd035",
+   "bytes": 17084,
+   "voice": "Aria"
+  },
+  "assets/audio/en/universe.mp3": {
+   "text": "69390925f91c1f1af07a1bbd990b193c2b22bb1c",
+   "bytes": 201836,
+   "voice": "Aria"
+  },
+  "assets/audio/en/uranus.mp3": {
+   "text": "e36dc1460f98b07bd5b362e8a6ef513338b7a29a",
+   "bytes": 123212,
+   "voice": "Aria"
+  },
+  "assets/audio/en/venus.mp3": {
+   "text": "b0d70a67df7d24c14c15b1d6eaf8835697754012",
+   "bytes": 118748,
+   "voice": "Aria"
+  },
+  "assets/audio/es/ariel.mp3": {
+   "text": "d3f749bb3d6ed26c18f6ba6ecede9920c6bee854",
+   "bytes": 25436,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/asteroids.mp3": {
+   "text": "bbe8cf022b2b8173749ffea0b67487653e9a4f1f",
+   "bytes": 111548,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/callisto.mp3": {
+   "text": "22bb9339cf79b12927fbf03e25466b8028168723",
+   "bytes": 49628,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/ceres.mp3": {
+   "text": "43a7de8267bcf0e58e1f761ac48973995aa3c3ae",
+   "bytes": 53516,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/charon.mp3": {
+   "text": "68a7010281637423b8897b970dfc8e7a2849728d",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/deimos.mp3": {
+   "text": "03aacb643399ee29d55e50f58916be1b85b810b1",
+   "bytes": 26012,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/dione.mp3": {
+   "text": "5beec25cbb7075dad48e82416354c71d7fd5ef07",
+   "bytes": 26732,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/earth.mp3": {
+   "text": "e5036bb5abc782235b00ac2df00fbf385f6ca4e8",
+   "bytes": 91676,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/enceladus.mp3": {
+   "text": "50ff81be770e18137ca5055006b163c115fba702",
+   "bytes": 25148,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/europa.mp3": {
+   "text": "42e785566112455ea6af7fd5a935d2ebe623a599",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g0209.mp3": {
+   "text": "e7e1e3b66e13aa02e57dd32bf5657c610f7eb66b",
+   "bytes": 82172,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g0224.mp3": {
+   "text": "3e9e07c947f147b41c0e8c431ca29db810520873",
+   "bytes": 195356,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g0253.mp3": {
+   "text": "ff52172551ab276f870264be94c614dd4adba24d",
+   "bytes": 88940,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g0292.mp3": {
+   "text": "b448266fdf728e0c6c9e47625ece26c8c137de79",
+   "bytes": 68348,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g0598.mp3": {
+   "text": "be6bbf22652f793b5bd9c0653dc14841eedfa076",
+   "bytes": 75836,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g2403.mp3": {
+   "text": "fa8fdbb49c852d2a86963a2566df58625be9468a",
+   "bytes": 92540,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g3031.mp3": {
+   "text": "af602b1d7e6ff1586478e6ec83dd41a28cb95c27",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g3034.mp3": {
+   "text": "6a16494bcbfd6ab4bafe45ee047956e8aaabf8d6",
+   "bytes": 94844,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g4258.mp3": {
+   "text": "e68d0ba878aa7c6f37deeb39aef0115648a32fdc",
+   "bytes": 81452,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g4486.mp3": {
+   "text": "a2b61d12d08b07f7c41e95857d3cded1f3427c68",
+   "bytes": 99452,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g4594.mp3": {
+   "text": "50fc0c6eaf3513daf8e6719d4490197191bfe38e",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g5128.mp3": {
+   "text": "7fc55266093435b165a577fd0bffac93150bbcb5",
+   "bytes": 89228,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g5194.mp3": {
+   "text": "c94d85364608d09cfcdfc3be2c06e7102f728844",
+   "bytes": 66044,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g5457.mp3": {
+   "text": "67cabe5535e9b51d62c75898b05b0ac1ded367d3",
+   "bytes": 92540,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/g6822.mp3": {
+   "text": "750e36fcf1fe7b7f9e3d8cbe68582fda10f1e229",
+   "bytes": 90380,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/ganymede.mp3": {
+   "text": "8c25b07ba4d90cbf31e09d2f0ea6951d2f15c058",
+   "bytes": 49628,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/halley.mp3": {
+   "text": "5c9731264c663f3c51a6cfd12ae6574a4a6cb1bb",
+   "bytes": 110972,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/iapetus.mp3": {
+   "text": "372073076c667d4cb64e977a8c680db8dca2cfcd",
+   "bytes": 66908,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/io.mp3": {
+   "text": "69f1477d18217f18cb0c19475e6d59056fb6f3a3",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/jupiter.mp3": {
+   "text": "c2b343e94f6ebe9c05a06a91874c5f4095ea2bac",
+   "bytes": 97292,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/kuiper.mp3": {
+   "text": "300b533bd96b55b732a76b4078f580659e278f57",
+   "bytes": 107660,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/mars.mp3": {
+   "text": "cd7a0ea0fda030a9a936d68c33f9fbd00d760517",
+   "bytes": 93980,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/mercury.mp3": {
+   "text": "8b928b71c88d8d11c3baaadbd17dd56cf6415157",
+   "bytes": 123500,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/milkyway.mp3": {
+   "text": "e2be38d15bb7f6d5cfa97e0fc8875006a4d07be1",
+   "bytes": 103484,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/mimas.mp3": {
+   "text": "6e34ae0f97184e180589a053e369a37f754a7fb0",
+   "bytes": 26732,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/miranda.mp3": {
+   "text": "7f9e8c126712e16d12e047a27e638ad29dd95a7b",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/moon.mp3": {
+   "text": "2d63a3f9c411bd23bdb0f6ddf1762dabe55d5270",
+   "bytes": 88076,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/neptune.mp3": {
+   "text": "1308b63fbcc2c186cab196f0b22398f2ff6cc915",
+   "bytes": 189020,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/oberon.mp3": {
+   "text": "f00e8a2b198b42c028d494d7119caf81214151db",
+   "bytes": 27596,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/phobos.mp3": {
+   "text": "676c723d28beb8a0d7080440360266b576a7636e",
+   "bytes": 24860,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/pluto.mp3": {
+   "text": "ddb1f78ffee03e4375718dacedb33d16bb5cb75d",
+   "bytes": 203420,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/proteus.mp3": {
+   "text": "2455c752ce0807efa6bf7f3b4600e2855cf38e6b",
+   "bytes": 25436,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/rhea.mp3": {
+   "text": "2975a1510d1eb8d005fc23334d1db7742b50173b",
+   "bytes": 26300,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s0.mp3": {
+   "text": "8d92f474484a1b1a42639016c2a27a4efee49bbd",
+   "bytes": 114284,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1046.mp3": {
+   "text": "4a80adef2786f562c4cc9790f159cb8bd772ca46",
+   "bytes": 71084,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s107.mp3": {
+   "text": "a2988a4782c763448716bcc0c6b0a2090e26e852",
+   "bytes": 64172,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1125.mp3": {
+   "text": "cf7a9b9787050e14c6bfbd5acf107ebb4d530369",
+   "bytes": 62444,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1174.mp3": {
+   "text": "dddfc00f7c857b85953c480e17a30a328ba4c9f1",
+   "bytes": 62444,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1358.mp3": {
+   "text": "0aecc4f582bba9518b5614764044157f40c53127",
+   "bytes": 57404,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1505.mp3": {
+   "text": "aa569d56b9cb88d78fd98893ecfdb8de420f311d",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1579.mp3": {
+   "text": "92a4a9605d9805008d62e6d11df8af4328c08b96",
+   "bytes": 56252,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1724.mp3": {
+   "text": "a4d7d8d1cbfdca97d37b5a8a0342ddeb4e8e6e9c",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1744.mp3": {
+   "text": "b82bf42d4aa171dd46c3c4775111af6b32d33b4e",
+   "bytes": 66332,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s1759.mp3": {
+   "text": "ebfbdd6c05a329c442e2c001b75ff0601c980d83",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2089.mp3": {
+   "text": "256a1e3a7f1e208f8625157b8da22e36a1383c3f",
+   "bytes": 124076,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2301.mp3": {
+   "text": "5a7e2e08505174d7fb88e6723c94c8e6d2880125",
+   "bytes": 59996,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2353.mp3": {
+   "text": "e3f823de5620b7ec82840b310c0a6f0e6f7cf005",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2476.mp3": {
+   "text": "e88a610139aca170be0c7974376a8699f8182f6d",
+   "bytes": 105356,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s252.mp3": {
+   "text": "3ea71a5a97deae86bf393eb7282d154d6b182135",
+   "bytes": 67772,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s258.mp3": {
+   "text": "9e628111e41394140744218e97cb500517375f38",
+   "bytes": 60716,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s259.mp3": {
+   "text": "8904354a21428c52869c4b55a296bd6fc75974bb",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2817.mp3": {
+   "text": "a0242d162cca433505e5f88be16d11d3da2b383a",
+   "bytes": 61868,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2905.mp3": {
+   "text": "113f88d60df1c8dbe4ed09247b7fcbdd916fff8d",
+   "bytes": 59132,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s2960.mp3": {
+   "text": "d946729da518bbacfba5acc45500fba72548292c",
+   "bytes": 56540,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s3932.mp3": {
+   "text": "36a01891fd3006cd8ab5f39d2fdf3f41e2a12e12",
+   "bytes": 50780,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4268.mp3": {
+   "text": "4bb14776da4bf220b368b5c902ca08b391fe3e07",
+   "bytes": 76124,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4496.mp3": {
+   "text": "71e0e033adf517333012bab0d48b99a67d3304e9",
+   "bytes": 68348,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4504.mp3": {
+   "text": "c20c330cf61c20db70f2e7793f61fe4788e2d4c4",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4512.mp3": {
+   "text": "81df3e2845a732b2eb45eadb247e307ea8ce90b3",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4523.mp3": {
+   "text": "ce5ea2cd29f2d53991255e6bd645509b624dd79e",
+   "bytes": 69644,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4758.mp3": {
+   "text": "420f2f5982bcd2e56b168818d2fee01d7713786e",
+   "bytes": 59708,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s4799.mp3": {
+   "text": "e81fd9e590ef9f0b769d970284c96c289ae64ddf",
+   "bytes": 60716,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s5029.mp3": {
+   "text": "848797f8972c53eb35641498ae3dcb440e269c4c",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s513.mp3": {
+   "text": "70965b453cca994e9222785cd74a644e190138e0",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s5195.mp3": {
+   "text": "87723c81705162b885f148d2ac8f199cd49d6a1c",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s5300.mp3": {
+   "text": "eb51048c938cf9eb894619544de8508cb5563374",
+   "bytes": 71948,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s5386.mp3": {
+   "text": "f7e7febc3c2af5441a6c9642ffb7d173f2a66e3a",
+   "bytes": 107804,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s5435.mp3": {
+   "text": "201e425fc4b82f56b563ec9619691337359f31b4",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s5436.mp3": {
+   "text": "47bb109f2472041d2db1e8d29313dfeb6d475e67",
+   "bytes": 85628,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6109.mp3": {
+   "text": "d19b0aaa427c9dac0aaad92587b7c3456a0f0add",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6116.mp3": {
+   "text": "981f32f11264a18575750daaf3c051fa09b781e7",
+   "bytes": 66908,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6385.mp3": {
+   "text": "e17d5372b7cdf6a52ffc657c462208e0ca354f32",
+   "bytes": 61868,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6690.mp3": {
+   "text": "2e308a2ebefd3e2d21bc5243eefd85e80e5e4162",
+   "bytes": 81452,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6955.mp3": {
+   "text": "cffb9558585f09983e902cd5fd0090fc58f34be4",
+   "bytes": 108380,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6985.mp3": {
+   "text": "959a240311a8317b9aa6a494633b7e19cb1f0d60",
+   "bytes": 71372,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s6986.mp3": {
+   "text": "29c93cd98bbb83940ec5bedc26a7a8294c16aa34",
+   "bytes": 67772,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s7050.mp3": {
+   "text": "96c456b6bf66a24157ae26c8fccf2dd5ed3dc404",
+   "bytes": 72236,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s7359.mp3": {
+   "text": "cac2a3b4fe706a2522ca3de40c2c39712f2feeb1",
+   "bytes": 61868,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s7485.mp3": {
+   "text": "77c0b19949426b6c3d0a294b60238f02bdedd76c",
+   "bytes": 112844,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s782.mp3": {
+   "text": "e560edd74b81d5ba15231fd724175219045cddba",
+   "bytes": 91676,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s7846.mp3": {
+   "text": "1713d72819ed40d28ffcc188d67c30d01ad68900",
+   "bytes": 81452,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s800.mp3": {
+   "text": "9525a2637864d24e82ac3019f86923e0d395826f",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s8061.mp3": {
+   "text": "f4b7b159d0cf8a1b36e6ff9dec2506b8667c9230",
+   "bytes": 72524,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s8252.mp3": {
+   "text": "6e0c61d010ef2f2bdc0a5619db1e1275f80b0d8e",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s8483.mp3": {
+   "text": "7ee99ad58807536d21a6a1cc99c95d144868b606",
+   "bytes": 65756,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s8665.mp3": {
+   "text": "a3d153d2e70c71984d566791ac3caaa1d68defa7",
+   "bytes": 63020,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s8714.mp3": {
+   "text": "c4bd301bf6681b63f33bff256ac176604d619743",
+   "bytes": 73388,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s9015.mp3": {
+   "text": "c992ef1c8798d82d1c78bf768fffa1f881c15100",
+   "bytes": 58556,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s9086.mp3": {
+   "text": "23a5843c12ee7240b5f17ff7cfef329fb72365ce",
+   "bytes": 71084,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s9088.mp3": {
+   "text": "b9719ec3baef247e2a7bfc821a72d1c6392531df",
+   "bytes": 64748,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s9170.mp3": {
+   "text": "5096e0a2c37ea2a5fb978cc19dc7e473e909c4e9",
+   "bytes": 66332,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/s9176.mp3": {
+   "text": "8e22ba08a3054d8943878f3aa01ebe9cad9803d4",
+   "bytes": 74108,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/saturn.mp3": {
+   "text": "2c5fc0820c5b66d2fe3f5a37b589572636f202f3",
+   "bytes": 110108,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/sun.mp3": {
+   "text": "505a54bb3c6ebb1e835ff054897847fc8dce1013",
+   "bytes": 105932,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/tethys.mp3": {
+   "text": "0a10629318b0ee70600bd6a862d8b588fb7af5e8",
+   "bytes": 26012,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/titan.mp3": {
+   "text": "99ebd45fc7dbd597f16870e82e9822d0a6728084",
+   "bytes": 43436,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/titania.mp3": {
+   "text": "eade1c5b1cdec0877279e9d90d9150365d3245db",
+   "bytes": 23996,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/triton.mp3": {
+   "text": "c1f1a4c4a0e7d57ccdf90b6ae467c2b7b603ac14",
+   "bytes": 57404,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/umbriel.mp3": {
+   "text": "3befde941329331e1a5db7f9a1518ac31ad8312f",
+   "bytes": 26300,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/universe.mp3": {
+   "text": "07bd6bb74d0d2889a36fe483d5f865566d69c0ab",
+   "bytes": 107660,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/uranus.mp3": {
+   "text": "8b07c15ee1322eea44bf0d8cc3ca4acc3b6665ed",
+   "bytes": 123788,
+   "voice": "Sofia"
+  },
+  "assets/audio/es/venus.mp3": {
+   "text": "1e1a776062f4d539ab87e96e9074539ffa8bb83d",
+   "bytes": 133724,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/ariel.mp3": {
+   "text": "cf8ff9ee6b39eb43235992ee7a933f14a0936dd0",
+   "bytes": 21260,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/asteroids.mp3": {
+   "text": "5cb4af7bada7ab6a921407eabf21e49d3a6e1bd1",
+   "bytes": 119324,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/callisto.mp3": {
+   "text": "f86d08c75cf013edbe348c1128f31d02915a2f8a",
+   "bytes": 45164,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/ceres.mp3": {
+   "text": "5a681ee3886bf8d606ec340c0ed2bdfdd79cb43f",
+   "bytes": 56108,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/charon.mp3": {
+   "text": "ab7275cbf7b4f3f982e0cf5c7baa0d617569e1d6",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/deimos.mp3": {
+   "text": "90bd7ef3ca8136f75a895767139567e1b0fea652",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/dione.mp3": {
+   "text": "1aace769e88fbaaaf55fd5dfef9b427a9205d720",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/earth.mp3": {
+   "text": "dc838d065463287a381bb62cb5bcf5a66e8953e4",
+   "bytes": 86204,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/enceladus.mp3": {
+   "text": "dd61a0f09415f03624e9733347be3abeaefd50e4",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/europa.mp3": {
+   "text": "f9aa55011bcc19aefdb28bf6f9cadd0a46124038",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g0209.mp3": {
+   "text": "4fc2a61b9a19649d94a2634d5e9a43efb70ee533",
+   "bytes": 82172,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g0224.mp3": {
+   "text": "7c39f24b10073e0330c851fc493636a1ea8251ca",
+   "bytes": 185852,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g0253.mp3": {
+   "text": "7d4fc7e8827004411d290d8c7e442453718a8fd0",
+   "bytes": 74684,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g0292.mp3": {
+   "text": "fb3741faca22c9ba12c10ca91586a081a118e910",
+   "bytes": 74972,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g0598.mp3": {
+   "text": "974806c55aa578916a179362e4c6c7845382e947",
+   "bytes": 68924,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g2403.mp3": {
+   "text": "77428c89553a90cc3106645cb92c87e4cd1699ff",
+   "bytes": 79724,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g3031.mp3": {
+   "text": "75c8d8000cba29d7c48561877c798b142be74ca9",
+   "bytes": 57116,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g3034.mp3": {
+   "text": "bd17f7e6c55c1ef594785e5774f54cad81404f48",
+   "bytes": 83612,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g4258.mp3": {
+   "text": "e575d20773fdf5f3826a76171df93814354c48e8",
+   "bytes": 72236,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g4486.mp3": {
+   "text": "45c8bcb7d7af0ade4d1a6f6c14aa29da63933d9e",
+   "bytes": 83324,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g4594.mp3": {
+   "text": "09fc805d6fa3de16a7f642d6bffce739c0dab970",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g5128.mp3": {
+   "text": "021aefdddbcde956c83e7369da602e3cb354e9ad",
+   "bytes": 75836,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g5194.mp3": {
+   "text": "0c8a6966f2c327d8691c324287dc02bd084f32a0",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g5457.mp3": {
+   "text": "e468153f78498371f9f8f97abc34c59526b8bc49",
+   "bytes": 83036,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/g6822.mp3": {
+   "text": "4e03acc64468ead8a93600da4bea8d055853711c",
+   "bytes": 73532,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/ganymede.mp3": {
+   "text": "e4d17b1f7c6ef135c5b9ab48efb1d42ce2e11c03",
+   "bytes": 44588,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/halley.mp3": {
+   "text": "d93eed57fe20de18931a175bf3a24373c2a8dd10",
+   "bytes": 105068,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/iapetus.mp3": {
+   "text": "84174e931bc553efd110e631e4b12a7a69a04c9b",
+   "bytes": 61868,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/io.mp3": {
+   "text": "b5330741b96f4dd34bf6bb004cb815ee50f62c05",
+   "bytes": 59708,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/jupiter.mp3": {
+   "text": "bc276d2e9b00f04c54bd9cc98ba0b260788b6053",
+   "bytes": 88940,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/kuiper.mp3": {
+   "text": "135f34339368da283d459f48cd7615faa591f5dc",
+   "bytes": 99740,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/mars.mp3": {
+   "text": "3dd7d2bddce3dcd745ab73bc348719922e5bf917",
+   "bytes": 82460,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/mercury.mp3": {
+   "text": "5a9c13149bac85e4a971dca6ded4fadaa1e13159",
+   "bytes": 117308,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/milkyway.mp3": {
+   "text": "6ad16db1c7a6e46e315ec8630b143341006ca124",
+   "bytes": 108956,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/mimas.mp3": {
+   "text": "825cd7dedeb4876de19c0e5895cf22d71453706b",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/miranda.mp3": {
+   "text": "076024337a05abd1bdcc07349b3fc3d3462ad14c",
+   "bytes": 46604,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/moon.mp3": {
+   "text": "01004761971aecec40da35037b4ccb9fdf3b0eb1",
+   "bytes": 83900,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/neptune.mp3": {
+   "text": "f9a02aa1908714f15035a1eb458b7c5f2b052f26",
+   "bytes": 171164,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/oberon.mp3": {
+   "text": "baed76b3e623b8cc223330cb744aa85d93b0cc39",
+   "bytes": 21980,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/phobos.mp3": {
+   "text": "f569c742f22aa3ef235e66a1116728cee124a469",
+   "bytes": 21548,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/pluto.mp3": {
+   "text": "bca077773ba4bf977a77b4429fa620ea5fd2453b",
+   "bytes": 196508,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/proteus.mp3": {
+   "text": "93f949c298fa20294863d4804bb61556b459357c",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/rhea.mp3": {
+   "text": "9d9963555182901fe94cc02c540346fef92216c1",
+   "bytes": 22268,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s0.mp3": {
+   "text": "0faccf24aeca798e4ddf4164853cfe8e1c73c3d2",
+   "bytes": 107372,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1046.mp3": {
+   "text": "2928bb58c0034153c16125f390a10fbc3b2316d7",
+   "bytes": 64460,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s107.mp3": {
+   "text": "8398d2a0d3e5b6aa80b0aec2d4242b795036c079",
+   "bytes": 59420,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1125.mp3": {
+   "text": "2dbf9f510d2d411cf06f058a6e0dcf2f28f8eb74",
+   "bytes": 60572,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1174.mp3": {
+   "text": "5a87fead3a85ccffea1df9446809e922e4b0b77d",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1358.mp3": {
+   "text": "8f34af00296257708638456f38bf0522eac0ac8e",
+   "bytes": 56252,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1505.mp3": {
+   "text": "673eff71aae36c0c551ceb06d72452283faa2af6",
+   "bytes": 46892,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1579.mp3": {
+   "text": "393dfea20b44b37d758f7cbe7e59ae55b86924f5",
+   "bytes": 53804,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1724.mp3": {
+   "text": "4e85dc14b8b334452c07026264a73ec01f662cab",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1744.mp3": {
+   "text": "84c611732b50d12272c664b1cf6c9888e5e71899",
+   "bytes": 70220,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s1759.mp3": {
+   "text": "eb6824c54b4def1baf15f19c2856bcfc4085d30b",
+   "bytes": 53804,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2089.mp3": {
+   "text": "5eaf77bd04fe31b6cba7e6e0e85a31bfb195f18b",
+   "bytes": 117308,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2301.mp3": {
+   "text": "2d492052b13221358679d7ae1b1cf8ea9236ffb3",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2353.mp3": {
+   "text": "1575eebca681f427b82f7d06b217bc353975b7c9",
+   "bytes": 62732,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2476.mp3": {
+   "text": "e7812807f5f4a6466e446ca9d828a6ed14487762",
+   "bytes": 97292,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s252.mp3": {
+   "text": "20e0b3597f8a1dc3f0b504079e40465ba9a3fe3b",
+   "bytes": 67484,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s258.mp3": {
+   "text": "8864c5ad01bdf3cf5bcfb5bab5c26ab8166dfb4e",
+   "bytes": 56540,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s259.mp3": {
+   "text": "1071581fc5dd59144d55fefee07944d13ae55e18",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2817.mp3": {
+   "text": "e3f84d7fdea5aa9d0948e7f11b44ce2259dd6920",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2905.mp3": {
+   "text": "153885cd1154410efd27a58a4d7311dda948028f",
+   "bytes": 53804,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s2960.mp3": {
+   "text": "b3be9e3d71f431ace3c233025f2346fb6fc127de",
+   "bytes": 45740,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s3932.mp3": {
+   "text": "f3df35665125a69e6b6856cfb849279dbe054324",
+   "bytes": 40124,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4268.mp3": {
+   "text": "7e880c007774db01b99188af936bba2a13e1cfc4",
+   "bytes": 69356,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4496.mp3": {
+   "text": "0ebcc1d893d5ab3f066ff065d5e461e00a256878",
+   "bytes": 66332,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4504.mp3": {
+   "text": "2614c628f22d5b028ca85d0d1ec7d91cc1f3f59f",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4512.mp3": {
+   "text": "a995b5e6609bfeb7a419319f9b6df3af75b52370",
+   "bytes": 60572,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4523.mp3": {
+   "text": "4de5f44f6e0cb3f0de7a6635e5a801b4877cff4f",
+   "bytes": 62156,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4758.mp3": {
+   "text": "e652f367da1b2ec7439803f0cf6921fd849de76a",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s4799.mp3": {
+   "text": "8c853eb6517bb8b74a5dc776c55342df76efcc8d",
+   "bytes": 53804,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s5029.mp3": {
+   "text": "8ab2aa9f79f6b9c11217aadada96c0f9c19287a0",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s513.mp3": {
+   "text": "99a60a966e32099de23ca2c203ca3f0defe21942",
+   "bytes": 56252,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s5195.mp3": {
+   "text": "f212069655d26745b94ddf56226511fdbd7100fc",
+   "bytes": 54956,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s5300.mp3": {
+   "text": "237bbb975d936888891a7591dad3e2b34c906418",
+   "bytes": 66908,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s5386.mp3": {
+   "text": "b64f170a44c2451b4edbc66600b6b5d0d8d31c89",
+   "bytes": 98732,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s5435.mp3": {
+   "text": "631bc3ca6327ba3be6537426a2ea41778b742247",
+   "bytes": 60572,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s5436.mp3": {
+   "text": "f4233c6733b8b4432d2449a6da9ce0fd108d3862",
+   "bytes": 92828,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6109.mp3": {
+   "text": "457e4425cad8f7eb377e9306e1e93e8705ac8eed",
+   "bytes": 62156,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6116.mp3": {
+   "text": "94193cd4a344a8a1e0c441620efafb029b277c87",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6385.mp3": {
+   "text": "d71f0fda6d0ba1734b8fcbe4b4294f1ed308a9d4",
+   "bytes": 54956,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6690.mp3": {
+   "text": "de95a6e1b44b73c9815d6d1f9d8324a4adc6747e",
+   "bytes": 69932,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6955.mp3": {
+   "text": "3bf3dfbaefaeb5c1c8aa9cc56f0c46a6f08a1c62",
+   "bytes": 99164,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6985.mp3": {
+   "text": "e2b3736c8ab76ece6e75af64a7779d9a906cefe7",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s6986.mp3": {
+   "text": "28f9ae5a21ab883dd3c820dbeb6d7a376d86b12e",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s7050.mp3": {
+   "text": "eac0cfe4ec262b01a85f28c393c03d0c37e3be6a",
+   "bytes": 66044,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s7359.mp3": {
+   "text": "3f94efb03c3adb2b7b205d55de2e6903b7dc3084",
+   "bytes": 57116,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s7485.mp3": {
+   "text": "0cf799939292361e8eedbb976428d0f030ce272d",
+   "bytes": 107804,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s782.mp3": {
+   "text": "93aed26192a86ae1affafc07b8a42e5327c578d5",
+   "bytes": 83900,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s7846.mp3": {
+   "text": "2b462275bfdc59a4c7d2047db640bb0e1194366b",
+   "bytes": 75836,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s800.mp3": {
+   "text": "1344736a8bcb7d726e37659a8211aa77a696be30",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s8061.mp3": {
+   "text": "24021d3092966baab700013efc39e62a12e4d1cf",
+   "bytes": 62732,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s8252.mp3": {
+   "text": "0ecdf149a5602f32f761122394af477165524db3",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s8483.mp3": {
+   "text": "757a0502678b19051f7edc7b766fa2369d74bb1c",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s8665.mp3": {
+   "text": "f1b4b4a92a0efe1c847ee06f4791e2890149217a",
+   "bytes": 51068,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s8714.mp3": {
+   "text": "f05138cb56798fa4d781913ffaea564accfadb9a",
+   "bytes": 68636,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s9015.mp3": {
+   "text": "763985acc6c2bbd7c64bac196219c1533372118d",
+   "bytes": 55532,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s9086.mp3": {
+   "text": "18356a863eddb9c214ac054e1847c1e26f57047e",
+   "bytes": 64892,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s9088.mp3": {
+   "text": "bfa1d5bc4724ddafb1a7eea76b3341188452d133",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s9170.mp3": {
+   "text": "df42429f8e7e2c5a2e74afac31427fc93eb4abab",
+   "bytes": 60572,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/s9176.mp3": {
+   "text": "cdb9e9b79d5c6e02c9109518fa723bfd928984fd",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/saturn.mp3": {
+   "text": "20fdd4876084ac8786c52b3ba98d7ba0cdb3244e",
+   "bytes": 88940,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/sun.mp3": {
+   "text": "5cf0909b51b985c858bee94dd22b74fb1fe908b8",
+   "bytes": 109820,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/tethys.mp3": {
+   "text": "a42c41d78bc38d45e4ed3199e00cad11c9762a43",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/titan.mp3": {
+   "text": "5c5cff543932ef5c3c4362619c5ffc6b207f8d99",
+   "bytes": 37964,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/titania.mp3": {
+   "text": "c79c5f46b59141ab925d3106609cc15da70a45d9",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/triton.mp3": {
+   "text": "f47bfe7b69426d757954857d46a3583c8592ef0a",
+   "bytes": 56108,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/umbriel.mp3": {
+   "text": "ea91cd665678881e17eedf2a4f50e23e9eb2f9b1",
+   "bytes": 23708,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/universe.mp3": {
+   "text": "bcf3e82451d029a536f0dbf501bdb0a5c5393fa7",
+   "bytes": 108380,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/uranus.mp3": {
+   "text": "bbf7484daa1e23b5f875beb321c760376ba08c56",
+   "bytes": 131276,
+   "voice": "Sofia"
+  },
+  "assets/audio/fr/venus.mp3": {
+   "text": "6b9608328258df9e8d75aee1c313685bdfc37072",
+   "bytes": 160796,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/ariel.mp3": {
+   "text": "80aba8e0f8d225153312f90519b9f4f0bea31bdc",
+   "bytes": 23708,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/asteroids.mp3": {
+   "text": "67da071b681844eb30cabc246f409d9a24811647",
+   "bytes": 119036,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/callisto.mp3": {
+   "text": "402a74b6be9cd0a43d044cf4d3863db43fabfc2f",
+   "bytes": 42428,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/ceres.mp3": {
+   "text": "19128e33303c64e438aeeaba6e32179a2cd2e61f",
+   "bytes": 48764,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/charon.mp3": {
+   "text": "c53750eac2d987ca7cc126c04da6ca62e4eb1b2c",
+   "bytes": 64460,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/deimos.mp3": {
+   "text": "7c763a4652c366f8f94539208c0e42ed9cf2df53",
+   "bytes": 24572,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/dione.mp3": {
+   "text": "27a4a309d908b7b8e7cf2fb6e1c4675bd406df1c",
+   "bytes": 23708,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/earth.mp3": {
+   "text": "9c6b0a7aebdf9ad5dcee82052d1b3d645760c40a",
+   "bytes": 105356,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/enceladus.mp3": {
+   "text": "89b896b7824f494f330a438617d007ae11715a7f",
+   "bytes": 25148,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/europa.mp3": {
+   "text": "77b0407ee9c2e593104b14f0d7c474f49887e71e",
+   "bytes": 61292,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g0209.mp3": {
+   "text": "ced56849de78d246e3f85206f6780359e65bc138",
+   "bytes": 74108,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g0224.mp3": {
+   "text": "0077af9e4b87dab2216c1555d5902b1f016d6e38",
+   "bytes": 177212,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g0253.mp3": {
+   "text": "589136024d52b75dd756287235099aef6037be80",
+   "bytes": 78572,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g0292.mp3": {
+   "text": "79e8b6776694dcc86fec81ed7847fdec51124674",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g0598.mp3": {
+   "text": "b7cde9e7fdcbcdb0e81f7016a1dbc6c919f4fd5a",
+   "bytes": 68060,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g2403.mp3": {
+   "text": "a494452e63e1eb4f3dab5539febd0e5ad2c3f196",
+   "bytes": 77996,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g3031.mp3": {
+   "text": "156e70cf98db72e9224445c0be64c7b2ada35734",
+   "bytes": 53516,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g3034.mp3": {
+   "text": "eca28c077cf4c48f5fa8f529b43dfceb942681b4",
+   "bytes": 83900,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g4258.mp3": {
+   "text": "33500e0e3c0f96d0a708d0dee2222706d4b3da9e",
+   "bytes": 77276,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g4486.mp3": {
+   "text": "57d52470165baafa4f367be3fb2a8f063aec4c18",
+   "bytes": 86924,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g4594.mp3": {
+   "text": "a457497ae31195ce3e490291e44775ffc61f63e3",
+   "bytes": 57116,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g5128.mp3": {
+   "text": "d65267ad3bdbf8b3c03571ab310f674bc69ef3eb",
+   "bytes": 74684,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g5194.mp3": {
+   "text": "9e5d011e7a53fe39fa778928aa456bde9f9214f0",
+   "bytes": 59708,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g5457.mp3": {
+   "text": "17df17ce475dc623f229c366d5916b64054b8e9c",
+   "bytes": 85916,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/g6822.mp3": {
+   "text": "8c5841f9bc108328a4bb2dd8b5862a509d80f7b0",
+   "bytes": 76700,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/ganymede.mp3": {
+   "text": "55f3d2d77bcd1ba17b6e563f9881034267f34f2d",
+   "bytes": 47900,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/halley.mp3": {
+   "text": "4fdbe9b33e76d9f4b7f45e9151528476718553f8",
+   "bytes": 111548,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/iapetus.mp3": {
+   "text": "5702bc989428ab71f863f60867eca0f45b56e4d9",
+   "bytes": 80876,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/io.mp3": {
+   "text": "b043665274bf34f82c1ace8aec57f7fb42b9c11d",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/jupiter.mp3": {
+   "text": "8c25771f4b21f51a1db30805dd8c38557dc8dc74",
+   "bytes": 90812,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/kuiper.mp3": {
+   "text": "877fdc5ce1dfee374450ca2fe72559bf76ea5302",
+   "bytes": 119900,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/mars.mp3": {
+   "text": "25d73f98746079a6946db32a429f9467f37f290e",
+   "bytes": 76412,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/mercury.mp3": {
+   "text": "df4718e6bf7daeb867eeef79b887f3b9930af8bd",
+   "bytes": 127100,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/milkyway.mp3": {
+   "text": "95eb10f27718fa2e97619e3cfd16461c2c5177bf",
+   "bytes": 110684,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/mimas.mp3": {
+   "text": "bc9f91848ab7118d49782cf1e0b41579d2dd38ff",
+   "bytes": 23420,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/miranda.mp3": {
+   "text": "a70042444ebcb9d3a0655d609ce8aa67f90d9824",
+   "bytes": 54668,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/moon.mp3": {
+   "text": "91dd4666803c45df3719d71d2dd4e5e5e36bf078",
+   "bytes": 89804,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/neptune.mp3": {
+   "text": "6d66f77c49bcf70807e254ba0c1a427c88db38f3",
+   "bytes": 190892,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/oberon.mp3": {
+   "text": "97436eb1ec4c13d34243ac50328875880a60d1b0",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/phobos.mp3": {
+   "text": "06b0e5357078e6b64703d5405ab871a760ea6edd",
+   "bytes": 24572,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/pluto.mp3": {
+   "text": "e39976862d3c426f3bf850a3cd036e782e500b5a",
+   "bytes": 190028,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/proteus.mp3": {
+   "text": "9aa56e8181c5b1cafaffb811f1f09902131ddf83",
+   "bytes": 23996,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/rhea.mp3": {
+   "text": "a57e6c265f5d915a619896578ca682f3e7abe3d9",
+   "bytes": 22844,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s0.mp3": {
+   "text": "5ba14f0e9872cfa072a0c6c4cd460e486e830bc0",
+   "bytes": 127676,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1046.mp3": {
+   "text": "1365951d293e4e70b5a8743cc9ea48e79b5b6161",
+   "bytes": 65756,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s107.mp3": {
+   "text": "2deadf7038a47e237f959565d56c31e946993dca",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1125.mp3": {
+   "text": "cc215e0a6115229ab6002bb01399936a965edc05",
+   "bytes": 59708,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1174.mp3": {
+   "text": "90b190abc0355373e080e446d87529e2f74fda11",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1358.mp3": {
+   "text": "f36ddecaa1cec40be734abcd8c4ba8771e9999a2",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1505.mp3": {
+   "text": "3cec36226c7707ea7e9b9f066f20ac8b7afbd86f",
+   "bytes": 47756,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1579.mp3": {
+   "text": "e1b6fccac1056bf2975b663d339832782fddbf62",
+   "bytes": 57404,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1724.mp3": {
+   "text": "074b6a37c0c859195fb8b0bc4012d1c7ab7045a3",
+   "bytes": 55532,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1744.mp3": {
+   "text": "c1f0cea55aaeaa7e6d8ba797a0a4080f6b96fda1",
+   "bytes": 63020,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s1759.mp3": {
+   "text": "9b8ae4b415e977210d8432f2cfc5816d32307f04",
+   "bytes": 45452,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2089.mp3": {
+   "text": "1acd9643ecb885e2c1311c19bfab4e5cf80a5540",
+   "bytes": 131276,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2301.mp3": {
+   "text": "adae0fb7c649ae2da4477b9a1bf16d38478f846d",
+   "bytes": 51932,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2353.mp3": {
+   "text": "ed2d465fe38e37f8f0e2c134dff55fc01e35a559",
+   "bytes": 59420,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2476.mp3": {
+   "text": "d51f63516a30a8fb0dd35319b92e729de2f135ae",
+   "bytes": 104492,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s252.mp3": {
+   "text": "8854aea98a7cb2a5b3ef21557b79754f0e9c0d51",
+   "bytes": 62156,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s258.mp3": {
+   "text": "3b28fc5dea0f2018d84aea5f5b54d19bca5f8d2b",
+   "bytes": 59420,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s259.mp3": {
+   "text": "c2614530ef19d5920f87bc3e1e93997a99d82365",
+   "bytes": 60716,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2817.mp3": {
+   "text": "7d82e395239dd88fc8a4f735fe059372e79e1bfa",
+   "bytes": 58556,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2905.mp3": {
+   "text": "8fd92e550530551c8b10621eef800bee5646d64d",
+   "bytes": 57116,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s2960.mp3": {
+   "text": "6acc5278292fefc2f8230526e13ab47eacac0319",
+   "bytes": 42140,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s3932.mp3": {
+   "text": "ec7c4175921b4d916bc40730d59f91f7473c7300",
+   "bytes": 46604,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4268.mp3": {
+   "text": "aa640890ce84822c89159b4611dfa4587de39c1f",
+   "bytes": 73100,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4496.mp3": {
+   "text": "93dd76b0e28c90e2cdaa8c33dec11a8eac533435",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4504.mp3": {
+   "text": "5dd63cf7be1e0089c72d5723740ec38baf2c57e8",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4512.mp3": {
+   "text": "2438f7c4cf660173ef2af31feb5b7d710879807b",
+   "bytes": 55244,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4523.mp3": {
+   "text": "78776b8d2f7224360fec0edc108452fd7024857b",
+   "bytes": 65180,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4758.mp3": {
+   "text": "276262a8954656f31c1c81e141f5726da066dac4",
+   "bytes": 52940,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s4799.mp3": {
+   "text": "d36abc98679052950213861870272a1f433d5836",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s5029.mp3": {
+   "text": "cf036d1a22de022d0250c3e94d86c0c3a53451fc",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s513.mp3": {
+   "text": "5deecf4b30f4519019db553a0c8b259ff39b6471",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s5195.mp3": {
+   "text": "3b285b4ab055b95074fd75bf973819f8c1028ddc",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s5300.mp3": {
+   "text": "4a1781cccf2df8dec82e67ae5474b01c6e88656c",
+   "bytes": 72524,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s5386.mp3": {
+   "text": "8820f4f8d97f194d683c1d5f8ebd87bfbe014df0",
+   "bytes": 99740,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s5435.mp3": {
+   "text": "83c068377adefd623c3a824254b1d3a45dbbf3d5",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s5436.mp3": {
+   "text": "fbbc35ad93d0ef83ca41d60b160d49913edc537e",
+   "bytes": 92828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6109.mp3": {
+   "text": "795f58f40e7106be885c31145c46802852684219",
+   "bytes": 61580,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6116.mp3": {
+   "text": "765f7109a15d0bf0d1a6d0538cc839a17267d38e",
+   "bytes": 59420,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6385.mp3": {
+   "text": "80a58c275f5db98290f6a091b78f1f2fad321da6",
+   "bytes": 58556,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6690.mp3": {
+   "text": "03557315c1973221d351331988150fd082aa48df",
+   "bytes": 72524,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6955.mp3": {
+   "text": "8e18a55d8c0e8f4f64a8a9fb6c00e5bb2c15f8c6",
+   "bytes": 107660,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6985.mp3": {
+   "text": "a7860f696166669f92864f9d83120d4d77c8b7ce",
+   "bytes": 68924,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s6986.mp3": {
+   "text": "f2c7795c594d16e7859f66daca94900d4415c2f3",
+   "bytes": 66332,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s7050.mp3": {
+   "text": "d207093277354494072b95ddb00452dfe455207a",
+   "bytes": 64172,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s7359.mp3": {
+   "text": "61ad108d5a258309362b9ac45211adf3c88ab3c8",
+   "bytes": 58844,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s7485.mp3": {
+   "text": "0e6e9343640930a3c4d91b5746adfce056899599",
+   "bytes": 108380,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s782.mp3": {
+   "text": "37d0dd1c2a8dc0b5c3e32d36457297dba24ba178",
+   "bytes": 94268,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s7846.mp3": {
+   "text": "7c365e005e491d0b07b34cf4d6633fbb69a7e43c",
+   "bytes": 69644,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s800.mp3": {
+   "text": "f1bc210d2f8cf6a3b679a900541a00d606431962",
+   "bytes": 66620,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s8061.mp3": {
+   "text": "91d2452f6a2d19641a757692ee0b4fbc1692b780",
+   "bytes": 64748,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s8252.mp3": {
+   "text": "129464620d9ba5189ab45844e4369656db470335",
+   "bytes": 58556,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s8483.mp3": {
+   "text": "f364e5af8b9b191f9c562af974953ef6a13c1444",
+   "bytes": 56828,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s8665.mp3": {
+   "text": "ab862fe950080f9f5b10b4180f00314cdd24e97d",
+   "bytes": 66620,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s8714.mp3": {
+   "text": "4342b825343ebbf7d2df4cdd28a09cf58d77f71a",
+   "bytes": 72524,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s9015.mp3": {
+   "text": "8ddc858be9b1e6b02d9e2b7051a5a56d66ad4dcc",
+   "bytes": 53516,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s9086.mp3": {
+   "text": "96fa49f5ec2fc60ca6bde1556010f2ad2a034e37",
+   "bytes": 66332,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s9088.mp3": {
+   "text": "d514bb8127f7185bf1ea08d3079800f04c7984e9",
+   "bytes": 59996,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s9170.mp3": {
+   "text": "ad990cb0c764e3a333ada95107154e6c0dd6082a",
+   "bytes": 60284,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/s9176.mp3": {
+   "text": "2fd98d38da5887634006a80262a776b28bbfd900",
+   "bytes": 68924,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/saturn.mp3": {
+   "text": "d7c10b926b4cd6e6330db71a1fadf4952c136d6a",
+   "bytes": 98156,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/sun.mp3": {
+   "text": "bc1c7b753af6040243aead60e75e9a263c9fa866",
+   "bytes": 113132,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/tethys.mp3": {
+   "text": "3f3e2dcd997865302f43fc950215a87bbe3dbd69",
+   "bytes": 25148,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/titan.mp3": {
+   "text": "646e50f99fdcf17d63934bb4533e01d49f0e8baa",
+   "bytes": 45452,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/titania.mp3": {
+   "text": "2b6c320a67c57ed0b83ab12cbc9f2ef9edbae34f",
+   "bytes": 24572,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/triton.mp3": {
+   "text": "2c1cb57d9bec272501850043c1f6e9bb21446e41",
+   "bytes": 61004,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/umbriel.mp3": {
+   "text": "ac5dd8122f41c54e79befc7fef4a0e01318cbcc2",
+   "bytes": 26012,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/universe.mp3": {
+   "text": "ba9ba0b20fc327c3662717677555486af88b4391",
+   "bytes": 107804,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/uranus.mp3": {
+   "text": "69d7e32aa03b8c6d021a9622a4b6d96a5943e2f4",
+   "bytes": 162812,
+   "voice": "Sofia"
+  },
+  "assets/audio/ja/venus.mp3": {
+   "text": "0dd0ca359419ca5facc9b36eb885af36a34502dd",
+   "bytes": 164972,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/ariel.mp3": {
+   "text": "7283a1155af9755cb78f8efb39978fc89980472c",
+   "bytes": 23132,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/asteroids.mp3": {
+   "text": "02774ad62b448b4d3ff48f33a7db069df4c2409c",
+   "bytes": 113132,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/callisto.mp3": {
+   "text": "383de27c770c54f4bb1e6bf4a8f35b9404aca703",
+   "bytes": 48476,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/ceres.mp3": {
+   "text": "d67a7edf640f9a9ca8454030ab2a5fd058ad260d",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/charon.mp3": {
+   "text": "0d8846f9204881d7734e107b5ac61c79dde05d63",
+   "bytes": 60284,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/deimos.mp3": {
+   "text": "98b20e2326b4d6a1f974d3c632ba7eea39879b4f",
+   "bytes": 21980,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/dione.mp3": {
+   "text": "4048babfdd74f5fc7d24fe114ebad9f38b339eac",
+   "bytes": 20972,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/earth.mp3": {
+   "text": "2cddd200046c281d15e514f4283c1524d275911e",
+   "bytes": 155180,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/enceladus.mp3": {
+   "text": "13116194c1014d9f2056810c12f251cbece382bc",
+   "bytes": 21836,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/europa.mp3": {
+   "text": "d0acd8da42121b353e1a001afbe1d40c4f56668e",
+   "bytes": 50492,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g0209.mp3": {
+   "text": "0c57112b6062d7527adf4964a42187325094952b",
+   "bytes": 65756,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g0224.mp3": {
+   "text": "22a26760896114b528fa46b7823d9158bedf502a",
+   "bytes": 162812,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g0253.mp3": {
+   "text": "d22b95e753a4b41225ce218d61eb21ae2e5d4f60",
+   "bytes": 76988,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g0292.mp3": {
+   "text": "398576c191898587960cc1979fe4c68f805f4fed",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g0598.mp3": {
+   "text": "cbacc32f47771ac7b771f318e211b40b964d451b",
+   "bytes": 60572,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g2403.mp3": {
+   "text": "e862ecc18d6909dbc55b284d9284c15d14f2b954",
+   "bytes": 80876,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g3031.mp3": {
+   "text": "46cddd25ea4be2a3ea3ae71f64c833461dc75f07",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g3034.mp3": {
+   "text": "7f64d253ecd1a4bc782978c54528863aab890a51",
+   "bytes": 79436,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g4258.mp3": {
+   "text": "0dd57d203ecb9f1365dd738f57397c632f33cc7b",
+   "bytes": 81740,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g4486.mp3": {
+   "text": "e9fa3cbb24734b0c52783ff65cec43ec7b9f5d89",
+   "bytes": 86636,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g4594.mp3": {
+   "text": "2f0be45fd522784eafafa9ffdcc4d6be1fcd1552",
+   "bytes": 54956,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g5128.mp3": {
+   "text": "e938d10d83e35f03fb8ce11c46f51545534ecaa4",
+   "bytes": 79724,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g5194.mp3": {
+   "text": "903362ea1ceda5b690ba13bca1b0df2ad2fd6127",
+   "bytes": 56108,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g5457.mp3": {
+   "text": "57bfa302f668da0456166042ec993664bcd9883a",
+   "bytes": 77276,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/g6822.mp3": {
+   "text": "2a335d4502458db8fe252a52b0754a5dc8a5f47f",
+   "bytes": 76700,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/ganymede.mp3": {
+   "text": "d9ddaa75bbfcfc942985f2095c19b9ee75f35f68",
+   "bytes": 44876,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/halley.mp3": {
+   "text": "e26d21a519e4c650d2f3f26371e3f2e6bb73efed",
+   "bytes": 96716,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/iapetus.mp3": {
+   "text": "12847f1991c64ac7f51108ed11c294487918e4e0",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/io.mp3": {
+   "text": "cdafc6e0ebd849d556b3d096e3725845b406e99a",
+   "bytes": 51644,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/jupiter.mp3": {
+   "text": "1d447354c4b0ab24b69de6ff72233add66b9e753",
+   "bytes": 141068,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/kuiper.mp3": {
+   "text": "1624692360e8162f8d5d59117295052225b5c505",
+   "bytes": 103916,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/mars.mp3": {
+   "text": "a0224e14655dbcb0cbdeb3d32dbbfbe0d0ece268",
+   "bytes": 188732,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/mercury.mp3": {
+   "text": "9175d806ddf8c5ab0dd9360b54d34447eb460c33",
+   "bytes": 114572,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/milkyway.mp3": {
+   "text": "d06f5f999cd1dbbd9aab56cf10b0da0f944711ab",
+   "bytes": 192332,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/mimas.mp3": {
+   "text": "e0cc06fc57dcdb2d1a1139174e44d499b3b99f0b",
+   "bytes": 21980,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/miranda.mp3": {
+   "text": "01e20f8a87eb2b7d4ce67a2a9548895e52244d0a",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/moon.mp3": {
+   "text": "74bbae1653484b98630ed181c72b1b8dcd7d07a5",
+   "bytes": 166988,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/neptune.mp3": {
+   "text": "796b54ae65a04a9e2058cc9e38883defe3b3ee35",
+   "bytes": 163100,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/oberon.mp3": {
+   "text": "76c4d2858622ea8d5df4a9911a0454c31fe96f09",
+   "bytes": 20972,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/phobos.mp3": {
+   "text": "c663cc1dc7659f37f85fdbf0d6cfee8e551b647a",
+   "bytes": 22556,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/pluto.mp3": {
+   "text": "f4c49c6ac1ce1fb1b9452f69f9bd93b96907230f",
+   "bytes": 173036,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/proteus.mp3": {
+   "text": "bc00121a4a09f10d470349c30f4403ce3f8329fc",
+   "bytes": 21980,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/rhea.mp3": {
+   "text": "91128ea65f22d5e608948c239a3ab86f4d05f1b7",
+   "bytes": 22556,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s0.mp3": {
+   "text": "5cc2739819a050264984d3b1af262df4af52d01c",
+   "bytes": 116732,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1046.mp3": {
+   "text": "a5483201602b1f55074af2ecdd126501d45fc891",
+   "bytes": 61868,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s107.mp3": {
+   "text": "d3b65cf76105cb850c8f722e6df5bae1bb67ea05",
+   "bytes": 59132,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1125.mp3": {
+   "text": "e67dcdd0a72fb445532ea6c4beffe24990100787",
+   "bytes": 62732,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1174.mp3": {
+   "text": "1fcefed4361f3d1491f5b977e44011e44ac1ab3e",
+   "bytes": 52076,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1358.mp3": {
+   "text": "80498a66c193caf7f2759f926b6af0e7964af2dd",
+   "bytes": 62732,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1505.mp3": {
+   "text": "92fc9c1f82b976759ac83b4e918274afbaee65ac",
+   "bytes": 49052,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1579.mp3": {
+   "text": "8ff292ebc129c4a8e6ff28d256ca8e5b00c4a87a",
+   "bytes": 55820,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1724.mp3": {
+   "text": "bd2ed6826d03fd61ad6f84ef21366ccf958ec12f",
+   "bytes": 54956,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1744.mp3": {
+   "text": "11b22f590fe382eca61384ba109f3e81064e6e4f",
+   "bytes": 53804,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s1759.mp3": {
+   "text": "47bd3db88cfc3ad6b424e4aeb71db76a4550309c",
+   "bytes": 52940,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2089.mp3": {
+   "text": "852305da635d40d07d668d790a06b8b54be63d3b",
+   "bytes": 122924,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2301.mp3": {
+   "text": "ed4353e0c34897ba9c339e764bdd4e8769d18574",
+   "bytes": 45452,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2353.mp3": {
+   "text": "051187b759e86e3c01643d080cd070903acf6673",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2476.mp3": {
+   "text": "28baa580e1bc5b1618807787179894b2ea67ad64",
+   "bytes": 97868,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s252.mp3": {
+   "text": "b9f2ebcb070d436516fbfdbe524d2d3efaae3474",
+   "bytes": 56540,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s258.mp3": {
+   "text": "aaea674001a928809dc92d20129e3ea40316ce8f",
+   "bytes": 59708,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s259.mp3": {
+   "text": "c0c204851b2166c2a1a1f432b1c44ed605d7b74a",
+   "bytes": 57404,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2817.mp3": {
+   "text": "d687d1720a2ad81d0c0893fab91a62b6290a39ce",
+   "bytes": 60284,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2905.mp3": {
+   "text": "6c412b46f72b11f20714415395c4970066126c20",
+   "bytes": 55532,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s2960.mp3": {
+   "text": "843186097dd79f9c0e55dcdb74721e9ad78c4ea8",
+   "bytes": 43004,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s3932.mp3": {
+   "text": "8e0102de0dce7361dcdf8c758b7439b28a29b789",
+   "bytes": 44876,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4268.mp3": {
+   "text": "59d4967d757d0f5a7ed20fe24c8abff12a1bac8a",
+   "bytes": 84476,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4496.mp3": {
+   "text": "ba895dec387534bc5ca82d4e58fb9830d01af41c",
+   "bytes": 68924,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4504.mp3": {
+   "text": "63f3f50d18f074ffe228692a365f6cf8960c1813",
+   "bytes": 57116,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4512.mp3": {
+   "text": "53c98f9a1af70c97a48fd7029226e79be46dd0f6",
+   "bytes": 54956,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4523.mp3": {
+   "text": "4e398064f14e64dbed4cac3a09b6fabfa57706ad",
+   "bytes": 67196,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4758.mp3": {
+   "text": "49f9273c45c7b403be4d84f3be46ff608bcfaaf7",
+   "bytes": 54092,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s4799.mp3": {
+   "text": "942e5c911d4a48965f65166a9764bcf9942583e4",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s5029.mp3": {
+   "text": "f1948decfdcf40a898b090bab284da382a8fa944",
+   "bytes": 58556,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s513.mp3": {
+   "text": "adec59ec94f95e6a1c95289a4d3194e3b6b5fca5",
+   "bytes": 57116,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s5195.mp3": {
+   "text": "9db06f4b94c4a288270005b2045a30f0a29593a9",
+   "bytes": 58556,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s5300.mp3": {
+   "text": "31d71170d78e765853ece4acde0ff867a63279a7",
+   "bytes": 62732,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s5386.mp3": {
+   "text": "22cbe31469a15c105834b3d142a4f601c1a92a70",
+   "bytes": 123788,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s5435.mp3": {
+   "text": "18233ca9e0d3a7a75dd324387995504111a17e20",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s5436.mp3": {
+   "text": "f83ceddbea3ca0c954dfebb2dbd54f1f050de42b",
+   "bytes": 76124,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6109.mp3": {
+   "text": "ed1e232f5cba4df0cbdfd6f85b428bf8480c0593",
+   "bytes": 63020,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6116.mp3": {
+   "text": "115ed3bd2bdfce6e6c8890dd5b118bc7127fd547",
+   "bytes": 57980,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6385.mp3": {
+   "text": "f952b89295a2ddefd11105953fd1f5ae02853173",
+   "bytes": 55532,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6690.mp3": {
+   "text": "f1eb70b0b3a585b44fe7492e2703a0e39b229ce9",
+   "bytes": 63596,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6955.mp3": {
+   "text": "20e03878769b61eae082f5feb39b46580b8dedd8",
+   "bytes": 98156,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6985.mp3": {
+   "text": "eb9f0f34e77ac882b5bff175cd2d69aaa2e4bc84",
+   "bytes": 63308,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s6986.mp3": {
+   "text": "d67a61712443f00b2addd73542a785cad5ff215f",
+   "bytes": 65180,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s7050.mp3": {
+   "text": "74bb8ea858584514e2aa840a8ad4697b3fc6afeb",
+   "bytes": 64460,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s7359.mp3": {
+   "text": "6a40c6aca07b42448c78dc523c729155c5bca19c",
+   "bytes": 55532,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s7485.mp3": {
+   "text": "64e833e1568244ccdb8ce61dd685248156843e92",
+   "bytes": 94844,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s782.mp3": {
+   "text": "642ddb10d73a43f4ccb73353a13eead43c9e865a",
+   "bytes": 89804,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s7846.mp3": {
+   "text": "ccca3b9193d70332f978a98d4f122e48bca83fdb",
+   "bytes": 61580,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s800.mp3": {
+   "text": "ea6574c2eb19e00e4258229b253dbc5628286de5",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s8061.mp3": {
+   "text": "0b416ed578c398974370e8df469f09290d3cc66d",
+   "bytes": 64748,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s8252.mp3": {
+   "text": "5483c78ca6fdaae9f4ca7b4579201546184adc1b",
+   "bytes": 58268,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s8483.mp3": {
+   "text": "50375de6bd0d8870a59d191d77d1f38e87079e0f",
+   "bytes": 57692,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s8665.mp3": {
+   "text": "d4a99919794b5d8234de2e25871ecef25a5f55d3",
+   "bytes": 46892,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s8714.mp3": {
+   "text": "ebb99fd11b2f1068d546fad0c4800e4f19e85e93",
+   "bytes": 71948,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s9015.mp3": {
+   "text": "5446e647cc5fd1c8536cd5c028907d4f4caa3264",
+   "bytes": 53804,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s9086.mp3": {
+   "text": "b8dc40db508855132d25ef6a43c2c8917c260e5c",
+   "bytes": 68924,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s9088.mp3": {
+   "text": "e5da452c6a593e9f61270c32f7b0ac52ef47d32b",
+   "bytes": 55244,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s9170.mp3": {
+   "text": "d0ff3e38df74c41bf5b59310df65f054c1ad7f85",
+   "bytes": 63884,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/s9176.mp3": {
+   "text": "30c6e2a372a13520a70310f69db2dcb4b5d3b4aa",
+   "bytes": 66620,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/saturn.mp3": {
+   "text": "58fb77216a523397c7a29eb68f829ae7f8edbee7",
+   "bytes": 147692,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/sun.mp3": {
+   "text": "35a1157190f31d868ba17e52970f81c552284542",
+   "bytes": 192044,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/tethys.mp3": {
+   "text": "6230a2996a4351d316f120ffde21f4cf184fd860",
+   "bytes": 21836,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/titan.mp3": {
+   "text": "42a99605cb63371b373ff22946c71faed591d3fa",
+   "bytes": 50492,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/titania.mp3": {
+   "text": "02b39bfe9d5d326609459eeeadcf7d767dd40046",
+   "bytes": 20684,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/triton.mp3": {
+   "text": "e698c24f028f03ba391ffb3fba7bd417b9e70fec",
+   "bytes": 54380,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/umbriel.mp3": {
+   "text": "2fc74e178cb751f7340ea0263574d3c48adda338",
+   "bytes": 23132,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/universe.mp3": {
+   "text": "c1447ee7695f7f0de8d1272ddf08d50a6b88df9a",
+   "bytes": 209900,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/uranus.mp3": {
+   "text": "7b1ab36fe9340162733f7c97da2a4a345b490f35",
+   "bytes": 138188,
+   "voice": "Sofia"
+  },
+  "assets/audio/zh/venus.mp3": {
+   "text": "cfc5e6fcb31b8f779538d142a7d26b181e528908",
+   "bytes": 146396,
+   "voice": "Sofia"
+  }
+ }
+}
