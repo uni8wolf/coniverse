@@ -1,0 +1,39 @@
+# Deploy the website version of Coniverse to GitHub Pages, so a visitor can open it in a browser
+# without downloading anything: https://uni8wolf.github.io/coniverse/
+# Only the files the browser actually loads are packaged; the desktop-app tools, tests and
+# screenshots stay out. The desktop installers are built separately by build-installers.yml.
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the site files
+        run: |
+          mkdir site
+          cp index.html style.css site/
+          cp -r src data assets vendor site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

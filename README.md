@@ -6,8 +6,9 @@ A local website for children that lets them zoom seamlessly from Earth out to th
 observable universe: planets and moons, the asteroid and Kuiper belts, the real constellations,
 the nearest stars, the Milky Way, other galaxies and the cosmic web. Each place has a short,
 child-friendly story and a longer detailed part in seven languages, and the short story can
-also be read aloud in every language. The site runs only on your own computer and home network —
-after the download it needs no internet connection.
+also be read aloud in every language. You can simply open the site in your browser on GitHub Pages,
+or run it on your own computer and home network — after the download, the desktop app and the local
+server need no internet connection.
 
 ## Screenshots
 
@@ -36,7 +37,13 @@ after the download it needs no internet connection.
 
 ## Getting started
 
-### Desktop app (recommended)
+### Open in your browser (no download)
+
+Open [https://uni8wolf.github.io/coniverse/](https://uni8wolf.github.io/coniverse/) and the whole
+journey loads right in the browser — on a computer, tablet or phone. The first visit downloads a few
+megabytes; the "Read to me" recordings for each language are fetched only when you press the button.
+
+### Desktop app
 
 Download an installer from the project's **GitHub Releases** page:
 
